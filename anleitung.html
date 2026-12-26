@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kurzanleitung – Streckenbuch-App by JKvoBS</title>
+<style>
+:root{--b:#1d4f91;--o:#d9822b;--g:#2e8b57;--r:#c62828;--v:#7b3fa0;--t:#1b1f24;--m:#5b6470;--l:#e6e9ee}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:#f7f8fa}
+main{max-width:720px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em;padding-top:.6em;border-top:1px solid var(--l)}
+.sub{color:var(--m);margin:0 0 1em}
+.card{background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px;margin:10px 0}
+.warn{border-left:5px solid var(--o)}
+ol,ul{padding-left:1.3em;margin:.3em 0}li{margin:.25em 0}
+kbd{display:inline-block;font:600 .9em system-ui,sans-serif;background:#fff;border:1px solid #c9ced6;border-bottom-width:2px;border-radius:6px;padding:0 .4em;white-space:nowrap}
+.c{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-.1em;margin-right:.3em}
+table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;border-top:1px solid var(--l)}td:first-child{white-space:nowrap;font-weight:600}
+.foot{color:var(--m);font-size:.85em;margin-top:2em}
+@media print{body{background:#fff}.card{break-inside:avoid}}
+</style></head><body><main>
+<h1>Streckenbuch-App – Kurzanleitung</h1>
+<p class="sub">Für Lokführer:innen. Die App läuft <b>parallel zur Streckentabelle</b> und gibt zusätzliche Hinweise. Massgebend bleiben die Vorschriften und die Streckentabelle.</p>
+
+<div class="card warn"><b>Deine Einträge gehören dir.</b> Alles, was du änderst, bleibt nur auf deinem Gerät. Niemand sonst sieht es. Sichere es ab und zu über <kbd>Export</kbd> → «Sicherung».</div>
+
+<h2>1. Installieren</h2>
+<ol>
+<li>Adresse der App in <b>Chrome</b> (Android) oder <b>Safari</b> (iPhone) öffnen.</li>
+<li>Android: Menü ⋮ → «App installieren» bzw. «Zum Startbildschirm hinzufügen». iPhone: Teilen → «Zum Home-Bildschirm».</li>
+<li>Einmal mit Netz öffnen, danach funktioniert die App auch <b>ohne Netz</b> (Tunnel, Funkloch).</li>
+</ol>
+<p>Am PC geht es auch ohne Installation: <b>Streckenbuch.html</b> herunterladen und doppelklicken.</p>
+
+<h2>2. Strecke finden – drei Wege</h2>
+<table>
+<tr><td>Eigene Strecken</td><td>Im Menü nach Gruppen geordnet, wie im Word-Streckenbuch. <kbd>☆ alle</kbd> / <kbd>★ nur</kbd> zeigt nur Favoriten.</td></tr>
+<tr><td><kbd>Karte</kbd></td><td>Eine oder mehrere Streckennummern <b>in Fahrtrichtung</b> antippen, <kbd>⇄ Richtung</kbd> dreht um, dann <kbd>Anzeigen</kbd>.</td></tr>
+<tr><td>Zugnummer</td><td>Nummer eingeben, Vorschlag antippen. Die App baut den Zuglauf auf, Halte sind blau markiert.</td></tr>
+</table>
+<p>Die Fahrwege der Zugläufe stimmen grundsätzlich, können aber im Detail abweichen (z. B. ein Betriebspunkt zu viel oder zu wenig). Korrigiere sie bei Bedarf selbst (siehe 5.).</p>
+
+<h2>3. Lesen</h2>
+<ul>
+<li>Von oben nach unten, wie ein Buch. <b>Links</b> die Einfahrseite (Einfahrt, AzE), in der Mitte Bahnhof und Halteort, <b>rechts</b> die Ausfahrseite (AzA, Ausfahrt, Bemerkung).</li>
+<li><b>Fett</b> = Bahnhof, <i>kursiv</i> = Haltestelle. Doppellinie = Gabelung, Alternativroute oder Stichstrecke.</li>
+<li><kbd>Bahnhofsnamen</kbd> blendet Namen und Kilometer ein.</li>
+<li>Zeile <b>⇄ Alternative via …</b>: antippen, wenn dein Zug über den anderen Weg fährt (z. B. Basel SBB – Muttenz via Basel SBB GB). Nochmals antippen = zurück. Im GPS-Modus wechselt die App selbst, wenn du klar auf der Alternative fährst.</li>
+<li>AzE/AzA sind grün, sobald etwas drinsteht. Weitere Farben über Schlagwörter (siehe 5.): <span class="c" style="background:var(--o)"></span>Hinweise und Gefahren · <span class="c" style="background:var(--g)"></span>Signale · <span class="c" style="background:var(--r)"></span>Geschwindigkeitsschwellen · <span class="c" style="background:var(--v)"></span>Funk.</li>
+</ul>
+
+<h2>4. Im Führerstand</h2>
+<ul>
+<li><kbd>Führerstand</kbd> = grosse Schrift, einhändig bedienbar. <kbd>🌙</kbd> = Nachtmodus.</li>
+<li>Zeile antippen = <b>gelb</b> markiert (wo bin ich). Weiter mit Scrollen.</li>
+<li><kbd>▶ Start (GPS)</kbd>: Die App springt selbst mit. Standort erlauben. Im Tunnel bleibt sie beim letzten Punkt stehen.</li>
+<li><kbd>⏸ Pause</kbd>: weiter nach Fahrplan-Fahrzeiten; hier das Profil wählen (S-Bahn, IR/RE, IC; bei einer Zugnummer zuerst «Zug …» mit den Fahrplanzeiten genau dieses Zugs). <kbd>■ Stopp</kbd> beendet das Mitspringen.</li>
+</ul>
+
+<h2>5. Eigene Einträge</h2>
+<ol>
+<li><kbd>✎ Bearbeiten</kbd> antippen und direkt in die Zellen schreiben.</li>
+<li>Zeile <b>lange drücken</b> = auswählen (mehrere möglich). Dann <kbd>▲</kbd> <kbd>▼</kbd> verschieben, <kbd>Duplizieren</kbd>, <kbd>Löschen</kbd>, <kbd>+ Zeile</kbd> (Zeile oder Trennlinie).</li>
+<li><kbd>↶</kbd> <kbd>↷</kbd> = Rückgängig / Wiederholen. <kbd>✔ Fertig</kbd> beendet das Bearbeiten.</li>
+</ol>
+<div class="card"><b>Gut zu wissen</b>
+<ul>
+<li>Ein Eintrag gilt für <b>alle Strecken, die gleich durch den Bahnhof fahren</b> (gleiche Einfahrt bzw. gleiche Ausfahrrichtung). Die Zahl <b>×n</b> zeigt, in wie vielen Strecken er vorkommt.</li>
+<li><b>Orange umrandet</b> = zwei verschiedene Werte. Lass den richtigen stehen, lösche den anderen.</li>
+<li><kbd>Original</kbd> setzt die Strecke auf den aktuellen Stand des Herausgebers zurück. Deine Änderungen an dieser Strecke gehen dabei verloren.</li>
+<li><kbd>Farben</kbd>: Schlagwörter hervorheben, pro Zeile ein Schlagwort. Gilt im ganzen Streckenbuch.</li>
+<li>Bahnhof/Haltestelle (Auswahl bei einer gewählten Zeile) gilt für den ganzen Betriebspunkt, in allen Strecken.</li>
+<li><kbd>Streckendaten</kbd>: Name, Gruppe, Streckennummern (auf der Karte oder per Suche wählen). <kbd>Gruppen</kbd> im Menü: Strecken zusammenfassen.</li>
+</ul></div>
+
+<h2>6. Hinweise an den Herausgeber</h2>
+<p>Fehler gefunden oder gute Einträge, die allen helfen? In der Strecke <kbd>An Herausgeber senden</kbd>: Die App schickt die Strecke mit deinen Einträgen über das Teilen-Menü (Mail, WhatsApp …). Du wählst selbst, an wen. Der Herausgeber prüft und übernimmt, was passt.</p>
+
+<h2>7. Updates</h2>
+<ul>
+<li>Das Streckenbuch wird zentral nachgeführt und kommt bei jedem Start mit Netz automatisch. Neue Strecken erscheinen von selbst.</li>
+<li>Wo du selbst etwas geändert hast, bleibt dein Wert. Hat der Herausgeber dasselbe Feld geändert, siehst du <b>beide Werte orange</b> und entscheidest selbst.</li>
+<li>Nach grossen Umbauten (neue Betriebspunkte) können eigene Einträge an den betroffenen Punkten wegfallen – dort neu eintragen.</li>
+</ul>
+
+<h2>8. Sichern und übertragen</h2>
+<ul>
+<li><kbd>Export</kbd> → «Sicherung» speichert alle eigenen Daten als <b>.sbk</b>-Datei. <kbd>Export Strecke</kbd> (in der Strecke) nur diese eine.</li>
+<li>Hast du seit über 24 Stunden neue Einträge, die nicht gesichert sind, erinnert dich das Menü mit einem orangen Balken: <kbd>Jetzt sichern</kbd> antippen. Im Führerstand erscheint er nie.</li>
+<li><kbd>Import</kbd> auf dem anderen Gerät: «Zusammenführen» ergänzt, «Überschreiben» ersetzt alles.</li>
+<li>iPhone: App unbedingt auf dem Home-Bildschirm installieren, sonst kann Safari die Daten nach längerer Pause löschen.</li>
+</ul>
+
+<p class="foot">Streckenbuch-App by JKvoBS · Daten: SBB R I-30131 (Betriebspunkte, © SBB AG), opentransportdata.swiss (Fahrplan 2027). Fehler und Wünsche bitte an den Herausgeber.</p>
+</main></body></html>

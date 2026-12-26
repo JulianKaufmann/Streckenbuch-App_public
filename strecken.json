@@ -1,0 +1,7904 @@
+{
+ "version": 1,
+ "routes": [
+  {
+   "id": "TH-FRI",
+   "name": "TH → FRI",
+   "direction": "W",
+   "group": "S1",
+   "nums": [
+    "121",
+    "322"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UTI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WCH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RUB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GUE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "OST",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WKD",
+     "halteort": "--",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "49/50 ca. -10m",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THOD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig ≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WUE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCMI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DUED",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRPO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRI",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "FRI-TH",
+   "name": "FRI → TH",
+   "direction": "O",
+   "group": "S1",
+   "nums": [
+    "121",
+    "322"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRI",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRPO",
+     "halteort": "Kl. Schild \n(bei 100m)",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DUED",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCMI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WUE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THOD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WKD",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein ",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OST",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "GUE",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "(160)",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "EVorSig Bremsen",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "RUB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "(140)",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "(140)",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WCH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "(120)",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "NZ Z0",
+     "aze": "",
+     "betriebspunkt": "KI",
+     "halteort": "Aschenbecher",
+     "aza": "",
+     "ausfahrt": "(120)",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UTI",
+     "halteort": "Bahnhofstafel",
+     "aza": "",
+     "ausfahrt": "100 Z0",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "TH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "TH-BR",
+       "z": "TH-BR"
+      }
+     ],
+     "link": "TH-BR",
+     "ziel": "TH-BR"
+    }
+   ]
+  },
+  {
+   "id": "LN-LPN",
+   "name": "LN → LPN",
+   "direction": "W",
+   "group": "S2",
+   "nums": [
+    "121",
+    "331"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig ≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "55 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OM",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein ",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "Bremsen für 75",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EMM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "105 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SIGN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "95 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BOW",
+     "halteort": "Zwerg im Feld",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZAE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "90 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "65 bis Gefällsbruch",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TI",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Spw.",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "eigenes VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "80 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "80 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Wäudli 100",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "GUE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "100 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "OST",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "65 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WKD",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "65 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "49/50 ca. -10m",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THOD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLM",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "30 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLMD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "30 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NGG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "45 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LPN",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "LPN-LN",
+   "name": "LPN → LN",
+   "direction": "O",
+   "group": "S2",
+   "nums": [
+    "121",
+    "331"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LPN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "65 ESig NGG Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NGG",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Z0 Rechtskurve vor FLMD",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLMD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "65 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FLM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "70 P860 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THOD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "70 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NWA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "60 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "40 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "80 Sig H302 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "80 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WKD",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OST",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "80 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GUE",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "115 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "100 Ende K Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TI",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "95 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "100 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZAE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "95 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BOW",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig ≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "80 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SIGN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "75 Z0",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EMM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OM",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "95 Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "Bänkli",
+     "aza": "",
+     "ausfahrt": "LN-LZ",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "LN-LZ",
+       "z": "LN-LZ"
+      }
+     ],
+     "link": "LN-LZ",
+     "ziel": "LN-LZ"
+    }
+   ]
+  },
+  {
+   "id": "BI-BP",
+   "name": "BI → BP",
+   "direction": "S",
+   "group": "S3 S31",
+   "nums": [
+    "321",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MAD",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BGG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "STU",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BUS",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "LY",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SUB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": [
+      [
+       "ZUB",
+       "o"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCUE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUEB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZOL",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LGUT",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "49/50 ca. -10m",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WBB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KSN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BPST",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BP",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "BP-BI",
+   "name": "BP → BI",
+   "direction": "N",
+   "group": "S3 S31",
+   "nums": [
+    "321",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BPST",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KSN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WBB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BNWE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Gl.2 Gruppensignal",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "Zwerg",
+       "o"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "Sektor A12",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LGUT",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "ZOL",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUEB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCUE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SUB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LY",
+     "halteort": "H",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BUS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "STU",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BGG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MAD",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BI",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "LN-TH",
+   "name": "LN → TH",
+   "direction": "S",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OM",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RAM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LUGO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HA",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Asig R",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "OBB",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BDFS",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BDF",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "BDF-SO",
+       "z": "BDF-SO"
+      }
+     ],
+     "link": "BDF-SO",
+     "ziel": "BDF-SO"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LYS",
+     "halteort": "Lattenzaun",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig ≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HBK",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MAT",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LGUT",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "49/50 ca. -10m",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WBB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KSN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BPST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "TO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UEA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "ESig ≠ VS",
+       "g"
+      ],
+      [
+       "\n\n",
+       null
+      ],
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "TH-LN",
+   "name": "TH → LN",
+   "direction": "N",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UEA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "UE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "THU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "KD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BPST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "KS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KSN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WBB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNVB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWY",
+     "halteort": "---",
+     "aza": "II",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNWD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LGUT",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MAT",
+     "halteort": "---",
+     "aza": "I",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HBK",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LYS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig ≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BDF",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "BDF-SO",
+       "z": "BDF-SO"
+      }
+     ],
+     "link": "BDF-SO",
+     "ziel": "BDF-SO"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BDFS",
+     "halteort": "E.P.",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OBB",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Asig",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HA",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "HA-KF",
+       "z": "HA-KF"
+      }
+     ],
+     "link": "HA-KF",
+     "ziel": "HA-KF"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LUGO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RAM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "RAM-SWG",
+       "z": "RAM-SWG"
+      }
+     ],
+     "link": "RAM-SWG",
+     "ziel": "RAM-SWG"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": [
+      [
+       "Kein Asig",
+       "o"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "RAM-SWG",
+   "name": "RAM → SWG",
+   "direction": "N",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RAM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GRMA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SWG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "SWG-RAM",
+   "name": "SWG → RAM",
+   "direction": "S",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SWG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GRMA",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RAM",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "LN-TH",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "LN-TH",
+       "z": "LN-TH"
+      }
+     ],
+     "link": "LN-TH",
+     "ziel": "LN-TH"
+    }
+   ]
+  },
+  {
+   "id": "BDF-SO",
+   "name": "BDF → SO",
+   "direction": "N",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BDF",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BDFB",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "KIAL",
+     "halteort": "Prellbock",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "AEF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "WR",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GLF",
+     "halteort": "Weichenlaterne",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": [
+      [
+       "Handweichenbereich",
+       "o"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIST",
+     "halteort": "M.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "I",
+     "betriebspunkt": "SO",
+     "halteort": "Signal abdecken",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "SO-BDF",
+   "name": "SO → BDF",
+   "direction": "S",
+   "group": "S4 S44",
+   "nums": [
+    "483",
+    "482",
+    "491",
+    "141",
+    "371"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": [
+      [
+       "Handweichenbereich",
+       "o"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GLF",
+     "halteort": "Ende Perron! (Bue)",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "WR",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Bue",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "UT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "AEF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "KIAL",
+     "halteort": "Sperrsignal",
+     "aza": [
+      [
+       "-I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BDFB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BDF",
+     "halteort": "5A",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "LN-TH",
+     "typ": "B",
+     "links": [
+      {
+       "t": "LN-TH",
+       "z": "LN-TH"
+      },
+      {
+       "t": "BDF-HA",
+       "z": "TH-LN"
+      }
+     ],
+     "link": "LN-TH",
+     "ziel": "LN-TH"
+    }
+   ]
+  },
+  {
+   "id": "BN-NE",
+   "name": "BN → NE",
+   "direction": "W",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBZ",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RCH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ROSS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GMM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "KZ-MRT-PAY",
+     "typ": "B",
+     "links": [
+      {
+       "t": "KZ-MRT-PAY",
+       "z": "KZ-MRT-PAY"
+      },
+      {
+       "t": "KZ-LY",
+       "z": "KZ-LY"
+      }
+     ],
+     "link": "KZ-MRT-PAY",
+     "ziel": "KZ-MRT-PAY"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "INS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZBR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MEP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SBLB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "NE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "NE-CF",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "NE-CF",
+       "z": "NE-CF"
+      }
+     ],
+     "link": "NE-CF",
+     "ziel": "NE-CF"
+    }
+   ]
+  },
+  {
+   "id": "NE-BN",
+   "name": "NE → BN",
+   "direction": "O",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NE",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SBLB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MEP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZBR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "INS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GMM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ROSS",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RCH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNBZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "KZ-MRT-PAY",
+   "name": "KZ → MRT → PAY",
+   "direction": "W",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "! ",
+       "o"
+      ],
+      [
+       "GSM R",
+       "m"
+      ],
+      [
+       " !",
+       "o"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "Am Boden",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUN",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LOEW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MRT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "2x FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "ASig",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Sperrsignal",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "AV",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "PAY",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "PAY-MRT-KZ",
+   "name": "PAY → MRT → KZ",
+   "direction": "O",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "PAY",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "AV",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       " Sperrsignal",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "200m n. ESig",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "FG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MRT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LOEW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUN",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein ASig",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "Zweites Perrondach",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "! ",
+       "o"
+      ],
+      [
+       "GSM R",
+       "m"
+      ],
+      [
+       " !",
+       "o"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "NE-BN",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "NE-BN",
+       "z": "NE-BN"
+      }
+     ],
+     "link": "NE-BN",
+     "ziel": "NE-BN"
+    }
+   ]
+  },
+  {
+   "id": "KZ-LY",
+   "name": "KZ → LY",
+   "direction": "N",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZPP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRAE",
+     "halteort": "«Fräschels»",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KAL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BRG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ABE",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ],
+      [
+       "!",
+       "o"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LYGR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "LY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "LY-KZ",
+   "name": "LY → KZ",
+   "direction": "S",
+   "group": "S5 S51 S52",
+   "nums": [
+    "381",
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LYGR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "ABE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BRG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KAL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FRAE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZPP",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "NE-BN",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "NE-BN",
+       "z": "NE-BN"
+      }
+     ],
+     "link": "NE-BN",
+     "ziel": "NE-BN"
+    }
+   ]
+  },
+  {
+   "id": "BN-SCBG",
+   "name": "BN → SCBG",
+   "direction": "S",
+   "group": "S6",
+   "nums": [
+    "372"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "----",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LBF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "Bue Z0",
+     "aze": "",
+     "betriebspunkt": "KOE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MOOS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MHN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SBR",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCBG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "FB6 Gl. 1; FB1 Gl. 2",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "SCBG-BN",
+   "name": "SCBG → BN",
+   "direction": "N",
+   "group": "S6",
+   "nums": [
+    "372"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCBG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SBR",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MHN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GAS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MOOS",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KOE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LBF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BNFI",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNAH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BWEY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BNW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BN",
+     "halteort": "Sektor A12",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "NE-CF",
+   "name": "NE → CF",
+   "direction": "N",
+   "group": "RE La Chaux-de-Fonds",
+   "nums": [
+    "272"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NEVS",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "DS* an Tunneldecke",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "DEU",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CP",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "Abschalten Km 8.8",
+     "aze": "",
+     "betriebspunkt": "CHN",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MML",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "GEC",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HGV",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "CF-NE",
+   "name": "CF → NE",
+   "direction": "S",
+   "group": "RE La Chaux-de-Fonds",
+   "nums": [
+    "272"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Tunnel: Bei Gefällsbruch Z0.",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HGV",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Gefährlich",
+       "o"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "30 a.P.",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "GEC",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "Kurz ++\n90 Z0",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MML",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CHN",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CP",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DEU",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "NEVS",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "NE",
+     "halteort": "H",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "NE-BN",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "NE-BN",
+       "z": "NE-BN"
+      }
+     ],
+     "link": "NE-BN",
+     "ziel": "NE-BN"
+    }
+   ]
+  },
+  {
+   "id": "LN-LZ",
+   "name": "LN → LZ",
+   "direction": "O",
+   "group": "RE Entlebuch",
+   "nums": [
+    "332"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TSCH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WIG",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Flugschnee",
+       "o"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "ESCH",
+     "halteort": "M.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCHH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HAS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ENT",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOPP",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "WH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCHA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LIT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GTS",
+     "halteort": "---",
+     "aza": "I",
+     "ausfahrt": "",
+     "bemerkung": "Komb. Signal an Tunneldecke",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LZ",
+     "halteort": "E.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "LZ-LN",
+   "name": "LZ → LN",
+   "direction": "W",
+   "group": "RE Entlebuch",
+   "nums": [
+    "332"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LZ",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GTS",
+     "halteort": "---",
+     "aza": "I",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LIT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCHA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Bhf Z0",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOPP",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ENT",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HAS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SCHH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Flugschnee",
+       "o"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "ESCH",
+     "halteort": "M.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WIG",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TSCH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LN",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "LN-LPN",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "LN-LPN",
+       "z": "LN-LPN"
+      }
+     ],
+     "link": "LN-LPN",
+     "ziel": "LN-LPN"
+    }
+   ]
+  },
+  {
+   "id": "WH-LTH",
+   "name": "WH → LTH",
+   "direction": "W",
+   "group": "VHB",
+   "nums": [
+    "493"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WH",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WHW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MAU",
+     "halteort": "",
+     "aza": [
+      [
+       "III",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "kmkm",
+       "r"
+      ]
+     ],
+     "bemerkung": "Holzverlad",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WSAU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "GET",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Kiesverlad",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "AzE",
+       "g"
+      ],
+      [
+       " ",
+       null
+      ],
+      [
+       "Im2",
+       "g"
+      ],
+      [
+       "  \n→ ",
+       null
+      ],
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "ZELL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "V-Schwelle bei Im2 am Einfahrabschnitt bei km 7.7",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HUE",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "HWIL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RBA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KDI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LHO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ],
+      [
+       " AzE MADI",
+       null
+      ]
+     ],
+     "bemerkung": "Auf Bahnhofgebiet MADI",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "MADI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GUBU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LOTZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "LTHS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LTH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "LTH-WH",
+   "name": "LTH → WH",
+   "direction": "O",
+   "group": "VHB",
+   "nums": [
+    "493"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LTH",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LTHS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LOTZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GUBU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MADI",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LHO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Haltestelle nach ASig (R 300.6 3.3.1)Auf Bahnhofgebiet MADI",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "3 Bue",
+     "aze": "",
+     "betriebspunkt": "KDI",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "2 Bue nach KDW doppelt überwacht",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RBA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Pfeiftafel",
+       "o"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "HWIL",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "HUE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Halt nur zeitweise",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZELL",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GET",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ],
+      [
+       " ",
+       "o"
+      ],
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": [
+      [
+       "Kiesverlad",
+       null
+      ],
+      [
+       "Auf den Rechten Gleisen ",
+       "o"
+      ],
+      [
+       "+1Abschnitt",
+       "g"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WSAU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "kmkm",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "III",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "MAU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "Holzverlad",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WHW",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ],
+      [
+       " Block",
+       null
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "WH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "TH-KF",
+   "name": "TH → KF",
+   "direction": "N",
+   "group": "R Tram",
+   "nums": [
+    "484"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "SWB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "STEF",
+     "halteort": "E.P.",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LAED",
+     "halteort": "Treppe",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "HMB",
+     "halteort": "E.P.",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Letzte W",
+       "o"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BK",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "STAL",
+     "halteort": "H +",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "KF-HA",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "KF-HA",
+       "z": "KF-HA"
+      }
+     ],
+     "link": "KF-HA",
+     "ziel": "KF-HA"
+    }
+   ]
+  },
+  {
+   "id": "KF-TH",
+   "name": "KF → TH",
+   "direction": "S",
+   "group": "R Tram",
+   "nums": [
+    "484"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "STAL",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "OD",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "50 a.P.",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ],
+      [
+       "!",
+       "o"
+      ]
+     ],
+     "betriebspunkt": "BK",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HMB",
+     "halteort": "E.P.",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LAED",
+     "halteort": "Mi.P.",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ],
+      [
+       "!",
+       "o"
+      ]
+     ],
+     "betriebspunkt": "STEF",
+     "halteort": "Zwergsignale",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "SWB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "TH",
+     "halteort": "§ m. Perron",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "KF-HA",
+   "name": "KF → HA",
+   "direction": "N",
+   "group": "R Modellbahn",
+   "nums": [
+    "484"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BIG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WALK",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIGE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SHIE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "EinfW",
+       "r"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "HA",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "1.W 70; EW  60",
+     "typ": "B",
+     "links": [
+      {
+       "t": "LN-TH",
+       "z": "LN-TH"
+      }
+     ],
+     "link": "LN-TH",
+     "ziel": "LN-TH"
+    }
+   ]
+  },
+  {
+   "id": "HA-KF",
+   "name": "HA → KF",
+   "direction": "S",
+   "group": "R Modellbahn",
+   "nums": [
+    "484"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SHIE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIGE",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "WALK",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BIG",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GH",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KF",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "KF-TH",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "KF-TH",
+       "z": "KF-TH"
+      }
+     ],
+     "link": "KF-TH",
+     "ziel": "KF-TH"
+    }
+   ]
+  },
+  {
+   "id": "LY-BUER",
+   "name": "LY → BUER",
+   "direction": "N",
+   "group": "R Büren",
+   "nums": [
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LY",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BUS",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DON",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BUER",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "BUER-LY",
+   "name": "BUER → LY",
+   "direction": "S",
+   "group": "R Büren",
+   "nums": [
+    "252"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BUER",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "GSM R",
+       "m"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "DON",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Deck. E.P.",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BUS",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "LY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "SP-IO",
+   "name": "SP → IO",
+   "direction": "O",
+   "group": "R Interlaken",
+   "nums": [
+    "361"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SP",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KH",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LSS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DAE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Frost /Reiff",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "IW",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "IO",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "IO-SP",
+   "name": "IO → SP",
+   "direction": "W",
+   "group": "R Interlaken",
+   "nums": [
+    "361"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "IO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "IW",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DAE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LSS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KH",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "DKW",
+       "r"
+      ]
+     ],
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "SP",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "TH-BR",
+   "name": "TH → BR",
+   "direction": "S",
+   "group": "RE Lötschberger",
+   "nums": [
+    "322",
+    "351"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GW",
+     "halteort": "---",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EIN",
+     "halteort": "---",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "SP",
+     "halteort": "H",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "AzA 2 kein VS",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "I",
+     "betriebspunkt": "HEU",
+     "halteort": "",
+     "aza": "I",
+     "ausfahrt": [
+      [
+       "km",
+       "r"
+      ]
+     ],
+     "bemerkung": "Km nach 2. Abschnitt",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "REIK",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FR",
+     "halteort": "Hochspannungsmast\n100m",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "ASig≠ VS",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BL",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FEB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "KA",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "km",
+       "r"
+      ],
+      [
+       "\nTunnel bei ",
+       null
+      ],
+      [
+       "2. Abschnitt",
+       "o"
+      ]
+     ],
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "GO",
+     "halteort": "Bahnhofsuhr",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "AB",
+     "halteort": "Nach Haus rechts",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "Bremsen bei Signal Bedarfshalt",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LL",
+     "halteort": "",
+     "aza": [
+      [
+       "[",
+       null
+      ],
+      [
+       "I",
+       "g"
+      ],
+      [
+       "]",
+       null
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "ASig versetzt",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Eigenes VS",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "BR",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "BR-TH",
+   "name": "BR → TH",
+   "direction": "N",
+   "group": "RE Lötschberger",
+   "nums": [
+    "322",
+    "351"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BR",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Eigenes VS",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "LL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EB",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "AB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "HT",
+     "halteort": "",
+     "aza": [
+      [
+       "!",
+       "o"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "Gruppensignal",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "Zwerg",
+       "o"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "GO",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ],
+      [
+       "!",
+       "o"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "ASig im Tunnel",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "VS im \nTunnel",
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "KA",
+     "halteort": "H",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FEB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BL",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "KG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "FR",
+     "halteort": "Ende Perrondach",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "REIK",
+     "halteort": "H",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MUE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "I",
+     "betriebspunkt": "HEU",
+     "halteort": "",
+     "aza": "I",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "SP",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "EIN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "GW",
+     "halteort": "",
+     "aza": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "TH",
+     "halteort": "",
+     "aza": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B",
+     "links": [
+      {
+       "t": "TH-FR",
+       "z": "TH-FRI"
+      }
+     ],
+     "link": "TH-FR",
+     "ziel": "TH-FRI"
+    }
+   ]
+  },
+  {
+   "id": "BI-BS",
+   "name": "BI → BS",
+   "direction": "N",
+   "group": "IR 56 Basel",
+   "nums": [
+    "291",
+    "341"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BI",
+     "halteort": "",
+     "aza": [
+      [
+       "III",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "V-Schwelle",
+       "r"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "3. Abschnitt",
+       "g"
+      ],
+      [
+       "\nBrücke",
+       null
+      ]
+     ],
+     "bemerkung": [
+      [
+       "** zu 3. Abschnitt",
+       "g"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "** zu Ausfahrt",
+       "g"
+      ]
+     ],
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIPO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIBD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "PIE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LEN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n1.W nach B",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "GN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "K im Tunnel",
+       "r"
+      ],
+      [
+       "\n\n",
+       null
+      ],
+      [
+       "Y",
+       "g"
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "MOU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "FSM",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CHZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n1.W Ende K",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "DMT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Km 87.4",
+       "r"
+      ],
+      [
+       "\nV-Strecke",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "SOY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LSB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BAER",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LFN",
+     "halteort": "",
+     "aza": [
+      [
+       "[I]",
+       "g"
+      ]
+     ],
+     "ausfahrt": [
+      [
+       "km 101.0",
+       "r"
+      ]
+     ],
+     "bemerkung": "[] = nur auf Gl. 2 \n   → Kombiniertes Signal mit Warnung. kein FB6!!",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "**",
+       "g"
+      ],
+      [
+       "\nfür ASig",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "ZWG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GREL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DUG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "AE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RUC",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein Ausfahrsignal",
+       "o"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "VS für Block",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BSDH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BS",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  },
+  {
+   "id": "BS-BI",
+   "name": "BS → BI",
+   "direction": "S",
+   "group": "IR 56 Basel",
+   "nums": [
+    "291",
+    "341"
+   ],
+   "stations": [
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BS",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BSDH",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "RUC",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "Kein Ausfahrsignal",
+       "o"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "MST",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DOR",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "**",
+       "g"
+      ],
+      [
+       "\nfür ASig",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "AE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "DUG",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "*",
+     "aze": "",
+     "betriebspunkt": "GREL",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "ASig steht für sich",
+       "g"
+      ]
+     ],
+     "bemerkung": "*Sehr lange Vorsignaldistanz",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "ZWG",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "LFN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BAER",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n1.W nach T&B",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "LSB",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "SOY",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n1.W nach K",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "DMT",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "CHZ",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": [
+      [
+       "Y",
+       "g"
+      ],
+      [
+       "\n1.W nach 4.T",
+       null
+      ]
+     ],
+     "aze": "",
+     "betriebspunkt": "MOU",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "GN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "LEN",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "PIE",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIBD",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIPO",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIMA",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    },
+    {
+     "einfahrt": "",
+     "aze": "",
+     "betriebspunkt": "BIM",
+     "halteort": "",
+     "aza": "",
+     "ausfahrt": [
+      [
+       "**",
+       "g"
+      ]
+     ],
+     "bemerkung": "",
+     "typ": "H"
+    },
+    {
+     "einfahrt": [
+      [
+       "V-Schwelle ",
+       "r"
+      ],
+      [
+       "\n",
+       null
+      ],
+      [
+       "1. Abschnitt",
+       "g"
+      ],
+      [
+       " Brücke",
+       null
+      ]
+     ],
+     "aze": [
+      [
+       "II",
+       "g"
+      ]
+     ],
+     "betriebspunkt": "BI",
+     "halteort": "",
+     "aza": [
+      [
+       "I",
+       "g"
+      ]
+     ],
+     "ausfahrt": "",
+     "bemerkung": "",
+     "typ": "B"
+    }
+   ]
+  }
+ ]
+}
