@@ -1,7 +1,8 @@
 // Offline-Speicher der App. Programmteile (html, js, css, Bilder): zuerst aus dem Speicher – schnell und offline.
 // Daten (*.json): zuerst online (höchstens 4 s warten), sonst aus dem Speicher – so kommt ein neuer Online-Stand ohne neue Version an.
-const V='sbk-25',A=['./','index.html','anleitung.html','styles.css','app.js','manifest.json','didok.json','strecken.json','fahrzeiten.json','karte.jpg','karte.json','strecken_info.json','koordinaten.json','radn_strecken.json','radn_typ.json','zuege.json','zug_bereiche.json','icon-192.png','icon-512.png'];
-self.oninstall=e=>e.waitUntil(caches.open(V).then(c=>c.addAll(A)).then(()=>self.skipWaiting()));
+const V='sbk-26',A=['./','index.html','anleitung.html','styles.css','app.js','manifest.json','didok.json','strecken.json','fahrzeiten.json','karte.jpg','karte.json','strecken_info.json','koordinaten.json','radn_strecken.json','radn_typ.json','zuege.json','zug_bereiche.json','icon-192.png','icon-512.png'];
+// cache:'reload' = frisch vom Server, nicht aus dem Zwischenspeicher des Browsers (sonst landet ein altes app.js in der neuen Version)
+self.oninstall=e=>e.waitUntil(caches.open(V).then(c=>c.addAll(A.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()));
 self.onactivate=e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V).map(x=>caches.delete(x)))).then(()=>clients.claim()));
 const net=q=>fetch(q).then(n=>{if(n.ok){const c=n.clone();caches.open(V).then(x=>x.put(q,c))}return n});
 const old=q=>caches.match(q,{ignoreSearch:true});
