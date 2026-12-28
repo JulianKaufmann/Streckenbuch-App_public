@@ -5,7 +5,7 @@ header{position:sticky;top:0;z-index:6}.h1{flex:1 1 100%;font-size:18px;display:
 .dt{display:block;font-size:17px}dialog p:empty{display:none}.nm{flex:1;font-size:18px}
 button,select,input,textarea{font:inherit;padding:8px 10px;border:1px solid #888;background:#fff;color:#000;border-radius:0}
 header input{flex:1;min-width:0}
-.info{margin-left:auto;flex:none;line-height:0;outline:1px solid #fff;outline-offset:-1px}
+.info{margin-left:auto;flex:none;line-height:0}
 .rt{display:flex;border-bottom:1px solid #bbb;background:#fff}.rt button{border:0;background:none}.rt button:first-child{flex:1;text-align:left;font-size:18px;padding:12px}.rt small{display:block;color:#555;font-size:12px}.rt button:last-child{font-size:26px;width:60px;color:#b8860b}
 h3{margin:0;padding:6px 10px;background:#cfd8e3;font-size:14px}
 .night .rt{background:#111;border-color:#444}.night .rt button{color:#fff}.night .rt small{color:#aaa}.night h3{background:#123}
