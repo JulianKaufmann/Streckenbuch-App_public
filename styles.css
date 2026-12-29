@@ -21,7 +21,7 @@ tr.act td{background:#ffe600;color:#000;border-top:3px solid #000;border-bottom:
 .cb{position:fixed;bottom:0;left:0;right:0;display:flex;gap:4px;padding:4px;background:#004f9f}.cb button{flex:1;font-size:19px;font-weight:700;padding:20px 4px}
 dialog{width:94%;max-width:520px}dialog label{display:block;margin:6px 0;font-size:13px}dialog textarea,dialog select,dialog input:not([type=checkbox]){width:100%}dialog button{margin:4px 4px 0 0}
 .mp.zg,.mp.zg a{cursor:grabbing}.mp{touch-action:pan-x pan-y;overflow:auto;height:calc(100vh - 130px);background:#fff}.mw{position:relative}.mw img{width:100%;display:block}.mw a{position:absolute;border:1px solid rgba(0,0,0,.25);cursor:pointer}.mw a.in{background:rgba(255,230,0,.5);border:2px solid #b8860b}.ch{display:flex;flex-wrap:wrap;gap:4px;padding:6px}
-.src{font-size:11px;color:#666;padding:10px}.night .src{color:#999}
+.src{font-size:11px;color:#666;padding:10px;overflow-wrap:anywhere}.src a{color:inherit}.night .src{color:#999}
 .az{font-size:2em;font-weight:700;text-align:center;line-height:1.1;overflow-wrap:normal;word-break:keep-all;letter-spacing:-1px}.gl{max-height:40vh;overflow:auto;margin:6px 0}.gl label{font-size:14px}
 .gs{color:#fff;font-size:13px}
 .am{display:inline-flex;gap:4px;align-items:center;flex-wrap:wrap}.gpsl{color:#fff;padding:0 4px}.gt{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;background:#555;color:#fff;font-size:13px}.gt.g1{background:#c62828}.gt.g2{background:#ef6c00}.gt.g3{background:#2e7d32}
