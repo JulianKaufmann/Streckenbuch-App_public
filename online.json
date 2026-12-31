@@ -3402,7 +3402,7 @@
   "UTI·von TH": {
    "betriebspunkt": "UTI",
    "typ": "B",
-   "halteort": ""
+   "halteort": "H"
   },
   "UTI·von TH·E": {
    "betriebspunkt": "UTI",
@@ -3418,7 +3418,7 @@
   "KI·von UTI": {
    "betriebspunkt": "KI",
    "typ": "H",
-   "halteort": ""
+   "halteort": "H"
   },
   "KI·von UTI·E": {
    "betriebspunkt": "KI",
@@ -3486,7 +3486,7 @@
   },
   "GUE·von RUB·E": {
    "betriebspunkt": "GUE",
-   "einfahrt": "",
+   "einfahrt": "km",
    "abschnE": ""
   },
   "GUE·nach OST·A": {
@@ -3738,7 +3738,7 @@
   "WUE·von FLM": {
    "betriebspunkt": "WUE",
    "typ": "H",
-   "halteort": ""
+   "halteort": "H"
   },
   "WUE·von FLM·E": {
    "betriebspunkt": "WUE",
@@ -3754,7 +3754,7 @@
   "SCMI·von FLM": {
    "betriebspunkt": "SCMI",
    "typ": "B",
-   "halteort": ""
+   "halteort": "H"
   },
   "SCMI·von FLM·E": {
    "betriebspunkt": "SCMI",
@@ -3786,7 +3786,7 @@
   "FRPO·von DUED": {
    "betriebspunkt": "FRPO",
    "typ": "H",
-   "halteort": "H"
+   "halteort": "Nach Wartehaus"
   },
   "FRPO·von DUED·E": {
    "betriebspunkt": "FRPO",
