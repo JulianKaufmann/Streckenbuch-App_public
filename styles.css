@@ -49,6 +49,9 @@ header #q,header #zn{flex:1 1 40%;min-width:120px}header #zn{flex-basis:170px;mi
 .ib{max-height:55vh;overflow:auto;margin:6px 0}.ib table{border-collapse:collapse;font-size:13px;width:100%}.ib td,.ib th{border-top:1px solid #ccc;padding:3px 4px;vertical-align:top;text-align:left;white-space:pre-wrap}
 
 .kp{position:fixed;inset:0;z-index:30;background:#fff;display:flex;flex-direction:column}.kp .mp{flex:1;height:auto}.kp .src{max-height:22vh;overflow:auto;margin:0;padding:4px 8px}.night .kp{background:#111}#nk{display:block;width:100%;margin:4px 0}
+/* eigene Änderungen rot eingerahmt */
+:root{--rot:#d50000}.night{--rot:#ff5252}.rt.ae,tr.ae,td.ae{outline:2px dashed var(--rot);outline-offset:-3px}td.cf.ae{outline-color:#ef6c00;position:relative}td.cf.ae::after{content:'';position:absolute;inset:4px;border:2px dashed var(--rot);pointer-events:none}
+.zeig{display:flex;align-items:center;gap:8px;padding:8px 10px;background:#fff;color:#000;border:2px dashed var(--rot)}.zeig span{flex:1;font-size:13px}.night .zeig{background:#111;color:#fff}
 /* Handy quer (PC und Hochformat nicht betroffen): wenig Höhe, darum niedrigere Kopfzeile und Zeilen, Karte links und Auswahl rechts daneben */
 @media (orientation:landscape) and (min-width:560px) and (max-height:500px){
 :root{--mh:50px}@supports(height:100dvh){:root{--vh:100dvh}}
@@ -60,3 +63,5 @@ header button,header select,header input{padding-top:6px;padding-bottom:6px}.hom
 }
 /* Tastatur offen und kaum mehr Platz: Kopfzeile scrollt mit, damit die Eingabe sichtbar bleibt */
 @media (max-height:260px){html{scroll-padding-top:0}header,th{position:static}}
+.warnr{background:#c62828;color:#fff;font-size:18px;font-weight:700;padding:12px;margin-bottom:8px}.warnr~ul{margin:4px 0;padding-left:20px}.warnr~p{margin:8px 0}.vwt{font-size:18px;font-weight:700}.vwt+p{margin:6px 0 10px}dialog button[class^=k-]{display:block;width:100%;margin:8px 0 0;padding:12px;font-weight:700}.k-r{background:#c62828;color:#fff}.k-o{background:#ffb300;color:#000}dialog button.k-w{background:#fff;color:#000;border:2px dashed #d50000}.k-g{background:#2e7d32;color:#fff}.k-b{background:#b3e5fc;color:#000}.tools .k-g{background:#2e7d32;color:#fff;font-weight:700}.tools .k-o{background:#ffb300;color:#000;font-weight:700;margin-right:6px}
+@media (orientation:landscape) and (min-width:560px) and (max-height:500px){dialog:has(.warnr){max-width:720px}.warnr{font-size:16px;padding:8px 12px;margin:0}.warnr~p,.warnr~ul{margin:3px 0}.warnr~div{display:flex;gap:8px}.warnr~div button{flex:1;margin:4px 0 0}form>p:empty+.warnr{margin-top:-4px}.vwt~div{display:grid;grid-template-columns:1fr 1fr;gap:6px}dialog:has(.vwt){max-width:620px}.vwt~div button[class^=k-]{margin:0}.vwt~div .k-o{grid-column:1/3}.vwt+p{margin:2px 0 6px}}
