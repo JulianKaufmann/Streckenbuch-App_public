@@ -1,4 +1,5 @@
-const VER='0.6.4';   // Version der App; setzt tools/build_release.py, zusammen mit der im service-worker.js
+const VER='0.7.0';   // Version der App; setzt tools/build_release.py, zusammen mit der im service-worker.js
+const EINREICHEN='https://script.google.com/macros/s/AKfycbwMucMA7UEbzYPUDrl07iJY85dbrAdIEubiU0VqcXGNFNx6_istM3qTsczRi3Untr4N/exec';   // Adresse der Google-Web-App (https://script.google.com/macros/s/…/exec), siehe drive/Code.gs. Darf öffentlich sein: Man kann dort nur Strecken abgeben, nichts lesen oder ändern. Leer = Einreichen ausgeschaltet
 const F=['einfahrt','abschnE','betriebspunkt','halteort','abschnA','ausfahrt','bemerkung'],H=['Einfahrt','Abschnitt einfahrseitig','Betr. Punkt','Halteort','Abschnitt ausfahrseitig','Ausfahrt','Bemerkung'],WD=[14,9,16,13,9,15,24],FL=['einfahrt','abschnE','halteort','abschnA','ausfahrt','bemerkung'];
 const CH='<svg viewBox="0 0 32 21" width="22" height="15" style="vertical-align:-2px"><path d="M0.4,17.2L1.4,14.5L3.4,11.3L4.0,9.2L5.6,7.9L7.2,6.2L7.5,3.5L11.1,2.6L14.4,2.9L17.4,2.3L18.5,0.4L19.8,1.5L22.4,1.9L25.0,3.5L25.4,5.5L24.5,7.5L25.2,7.9L27.2,8.0L31.1,9.0L31.4,10.1L31.3,12.3L29.1,12.5L28.7,16.0L23.9,14.7L22.2,15.7L21.2,20.2L19.5,18.0L17.4,16.0L15.2,16.0L12.7,19.3L8.7,19.7L6.8,18.0L6.2,14.6L4.1,14.5L2.1,15.5Z" fill="#c8102e"/></svg>',MR=1.425;   // MR = Seitenverhaeltnis von karte.jpg
 const SIG='<svg class="sgi" viewBox="0 0 24 52" width="12" height="26" aria-hidden="true"><polygon points="7,1.5 17,1.5 22.5,7 22.5,38 17,43.5 7,43.5 1.5,38 1.5,7" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="11.5" r="4" fill="#3d3d3d"/><circle cx="12" cy="22.5" r="4" fill="#e8382d"/><circle cx="12" cy="33.5" r="4" fill="#3d3d3d"/><rect x="10" y="44.5" width="4" height="7" fill="#cfd6df"/></svg>',SGH=l=>`<span class="sg" title="Abschnitt ${l=='E'?'einfahrseitig':'ausfahrseitig'}">${SIG}${l}</span>`;
@@ -429,6 +430,12 @@ const mitBasis=rs=>{   // für den Herausgeber: Strecken samt Online-Wert zur Ze
 const dl=async(n,data,x='sbk')=>{const j=JSON.stringify(data,null,x=='sbk'?1:0),C=window.Capacitor;n=n.replace(/[^\w\-]+/g,'_');
  if(C?.isNativePlatform?.()){try{const P=C.Plugins,r=await P.Filesystem.writeFile({path:n+'.'+x,data:j,directory:'CACHE',encoding:'utf8'});await P.Share.share({title:n+'.'+x,url:r.uri})}catch(e){if(!/cancel/i.test(e.message))note('Export fehlgeschlagen: '+e.message);return false}return true}
  const a=E('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));a.download=n+'.'+x;a.click();return true};
+// ---- Änderung einreichen
+const einsendung=(r,von)=>({...mitBasis([r]),art:'einsendung',von});
+async function einreichen(p){   // an die Google-Web-App. text/plain statt application/json: sonst fragt der Browser vorher an (Preflight), und das beantwortet Google nicht. Google leitet die Antwort auf eine zweite Adresse um -> redirect:'follow'
+ const st=new AbortController(),t=setTimeout(()=>st.abort(),45000);
+ try{const q=await fetch(EINREICHEN,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p),redirect:'follow',credentials:'omit',signal:st.signal});
+  const a=JSON.parse(await q.text());if(a.status!='success'&&a.status!='error')throw Error('Antwort');return a}finally{clearTimeout(t)}}   // Fehlerseite von Google statt JSON -> Fehler
 const mapPt=(m,x,y)=>{const a=m.querySelector('.mw').offsetWidth;return[(m.scrollLeft+x)/a,(m.scrollTop+y)/a]};   // Kartenpunkt an der Stelle (x, y) des Ausschnitts
 function setZoom(m,z,x,y,set,f=mapPt(m,x,y)){   // Karte m auf z % vergrössern; der Kartenpunkt f bleibt an der Stelle (x, y), sobald die Karte grösser als der Ausschnitt ist
  const w=m.querySelector('.mw'),[fx,fy]=f;z=Math.max(100,Math.min(700,z));set(z);w.style.width=mwW(z);const b=w.offsetWidth;m.scrollLeft=fx*b-x;m.scrollTop=fy*b-y}
@@ -465,10 +472,13 @@ const A={
  async del(){if(await yes('«'+cur.name+'» löschen? Die Einträge der Betriebspunkte bleiben im zentralen Speicher.')){S.routes=S.routes.filter(r=>r!=cur);save();A.back()}},
  expr(){dl(cur.id,pack([cur]))},
  alt(d){const c=altsFor(cur)[+d.x];if(!c)return;snap();swapAlt(c);save(1);render()},
- async send(){const von=await ask('Strecke «'+cur.name+'» mit deinen Änderungen beim Herausgeber einreichen.\nDein Name oder Kürzel (freiwillig, für Rückfragen):','');if(von===null)return;
-  const d={...mitBasis([cur]),art:'einsendung',von},dn=s=>s.replace(/[äöüÄÖÜ]/g,c=>({ä:'ae',ö:'oe',ü:'ue',Ä:'Ae',Ö:'Oe',Ü:'Ue'}[c])).replace(/[^\w\-]+/g,'-').replace(/^-+|-+$/g,''),n=['Einsendung',dn(cur.id),d.datum,dn(von)||'ohne-Namen'].join('_');
-  if(!window.Capacitor?.isNativePlatform?.())try{const f=new File([JSON.stringify(d)],n+'.sbk',{type:'application/json'});if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'Streckenbuch: '+cur.name,text:'Einsendung für das Streckenbuch: '+cur.name});return}}catch(e){if(e.name=='AbortError')return}
-  await dl(n,d);if(!window.Capacitor?.isNativePlatform?.())note('Die Datei «'+n+'.sbk» ist gespeichert (Downloads). Sende sie per Mail an den Herausgeber.')},
+ async send(){const r=cur,id=crypto.randomUUID?.()||Date.now()+'-'+Math.random();let von='',hin='';   // dieselbe id bei jedem Versuch: nach einem Netzabbruch entsteht keine zweite Datei
+  if(!EINREICHEN)return note('Einreichen ist noch nicht eingerichtet. Mit «Export Strecke» kannst du die Strecke lokal speichern.');
+  for(;;){const x=await modal((hin?hin+'\n\n':'')+'Strecke «'+r.name+'» mit deinen Änderungen beim Herausgeber einreichen.\nSie kommt in seinen Google-Drive-Ordner. Das braucht Netz.',null,[['Einreichen','ok'],['Abbrechen','x']],`<label>Dein Name oder Kürzel (freiwillig, für Rückfragen)<input name="von" maxlength="40" value="${esc(von)}"></label>`);
+   von=(x.f.von||'').trim();if(x.v!='ok')return;
+   const w=modal('Wird eingereicht …',null,[]);let a;try{a=await einreichen({id,titel:r.id,autor:von,daten:einsendung(r,von)})}catch(e){a={status:'error',grund:'netz'}}dm.close();await w;
+   if(a.status=='success')return note('Danke! Deine Änderung ist eingereicht. Der Herausgeber prüft sie.');
+   hin=a.grund=='netz'?'Nicht eingereicht: keine Verbindung zum Herausgeber. Versuche es mit Netz nochmals. Lokal speichern kannst du die Strecke mit «Export Strecke».':'Nicht eingereicht: '+(a.message||'unbekannter Fehler')}},
  async inbox(){const L=S.inbox,x=await modal('Herausgeber: Eingang\nEingesandte Strecken. Sie bleiben getrennt von deinen Daten, bis du sie übernimmst. Für alle sichtbar wird es erst mit «Veröffentlichen …».',null,[...L.map((e,i)=>[(e.done?'✔ ':'')+esc(e.route)+' – '+esc(e.von||'ohne Namen')+(e.datum?', '+esc(e.datum):''),'o'+i]),['+ Dateien hinzufügen','add'],['Schliessen','x']]);
   if(x.v=='add')return inboxAdd();
   if(x.v?.[0]=='o')return inboxOpen(+x.v.slice(1))},async expall(){await A.bksave();render()},
