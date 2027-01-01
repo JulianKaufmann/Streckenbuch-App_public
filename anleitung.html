@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kurzanleitung – Streckenbuch-App by JKvoBS</title>
+<title>Kurzanleitung – Streckenbuch-App LPV</title>
 <style>
 :root{--b:#1d4f91;--o:#d9822b;--g:#2e8b57;--r:#c62828;--v:#7b3fa0;--t:#1b1f24;--m:#5b6470;--l:#e6e9ee}
 *{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:#f7f8fa}
@@ -31,9 +31,9 @@ table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;
 
 <h2>2. Strecke finden – drei Wege</h2>
 <table>
-<tr><td>Eigene Strecken</td><td>Im Menü nach Gruppen geordnet, wie im Word-Streckenbuch. <kbd>☆ alle</kbd> / <kbd>★ nur</kbd> zeigt nur Favoriten.</td></tr>
+<tr><td>Eigene Strecken</td><td>Im Menü nach Gruppen geordnet, wie im Word-Streckenbuch. Titel der Gruppe antippen: auf- und zuklappen. <kbd>☆</kbd> zeigt nur Favoriten (dann ausgefüllt auf Gelb), <kbd>A–Z</kbd> ordnet alphabetisch.</td></tr>
 <tr><td><kbd>Karte</kbd></td><td>Eine oder mehrere Streckennummern <b>in Fahrtrichtung</b> antippen, <kbd>⇄ Richtung</kbd> dreht um, dann <kbd>Anzeigen</kbd>. Vergrössern mit zwei Fingern oder dem Mausrad.</td></tr>
-<tr><td>Zugnummern-Tool</td><td>Zugnummer eingeben, Vorschlag antippen. Die App baut den Zuglauf auf, Halte sind blau markiert.</td></tr>
+<tr><td>Zugnummern-Tool</td><td>Zugnummer eingeben, Vorschlag antippen. Die App baut den Zuglauf auf, Halte haben links einen Balken.</td></tr>
 </table>
 <p>Die Fahrwege der Zugläufe stimmen grundsätzlich, können aber im Detail abweichen (z. B. ein Betriebspunkt zu viel oder zu wenig). Korrigiere sie bei Bedarf selbst (siehe 5.).</p>
 
@@ -50,7 +50,7 @@ table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;
 
 <h2>4. Im Führerstand</h2>
 <ul>
-<li><kbd>Führerstand</kbd> = grosse Schrift, einhändig bedienbar. <kbd>🌙</kbd> = Nachtmodus.</li>
+<li><kbd>Führerstand</kbd> = grosse Schrift, einhändig bedienbar. Der Mond schaltet den Nachtmodus ein.</li>
 <li>Zeile antippen = <b>gelb</b> markiert (wo bin ich). Weiter mit Scrollen. Geht hoch und quer.</li>
 <li><kbd>▶ Start (GPS)</kbd>: Die App springt selbst mit. Standort erlauben. Im Tunnel bleibt sie beim letzten Punkt stehen.</li>
 <li><kbd>⏸ Pause</kbd>: weiter nach Fahrplan-Fahrzeiten; hier das Profil wählen (S-Bahn, IR/RE, IC; bei einer Zugnummer zuerst «Zug …» mit den Fahrplanzeiten genau dieses Zugs). Bei Verspätung die richtige Zeile antippen, die Fahrzeit läuft ab dort weiter. <kbd>■ Stopp</kbd> beendet das Mitspringen.</li>
@@ -69,7 +69,7 @@ table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;
 <li><kbd>Original</kbd> setzt die Strecke auf den aktuellen Stand des Herausgebers zurück. Deine Änderungen an dieser Strecke gehen dabei verloren.</li>
 <li><kbd>Hervorheben</kbd>: Schlagwörter und Farben, pro Zeile ein Schlagwort. Gilt im ganzen Streckenbuch und reist in exportierten Dateien mit.</li>
 <li>Bahnhof/Haltestelle (Auswahl bei einer gewählten Zeile) gilt für den ganzen Betriebspunkt, in allen Strecken.</li>
-<li><kbd>Streckendaten</kbd>: Name, Gruppe, Streckennummern (auf der Karte oder per Suche wählen). <kbd>Gruppieren</kbd> im Menü: Strecken zusammenfassen.</li>
+<li><kbd>Streckendaten</kbd>: Name, Gruppe, Streckennummern (auf der Karte oder per Suche wählen). <kbd>Gruppieren</kbd> im Menü: Gruppe wählen oder erstellen, dann Strecken suchen und antippen. Dort lassen sich Gruppen auch umbenennen, löschen und auf den Standard zurücksetzen. Strecken und Einträge bleiben dabei immer erhalten, und Gruppen werden nie eingereicht.</li>
 </ul></div>
 
 <h2>6. Änderung einreichen</h2>
@@ -78,6 +78,7 @@ table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;
 <h2>7. Updates</h2>
 <ul>
 <li>Das Streckenbuch wird zentral nachgeführt und kommt bei jedem Start mit Netz automatisch. Neue Strecken erscheinen von selbst. Die Version steht oben rechts im Menü.</li>
+<li>Ist eine neue Version der App geladen, steht im Menü <b>Neue Version bereit</b>: <kbd>Jetzt neu starten</kbd> antippen, deine Einträge bleiben erhalten. In der Strecke und im Führerstand erscheint der Balken nie. Vor Version 0.9.0 gibt es ihn noch nicht: App ganz schliessen, mit Netz öffnen, kurz warten, nochmals schliessen und öffnen.</li>
 <li>Wo du selbst etwas geändert hast, bleibt dein Wert. Hat der Herausgeber dasselbe Feld geändert, siehst du <b>beide Werte orange</b> und entscheidest selbst.</li>
 <li>Nach grossen Umbauten (neue Betriebspunkte) können eigene Einträge an den betroffenen Punkten wegfallen – dort neu eintragen.</li>
 </ul>
@@ -85,13 +86,13 @@ table{border-collapse:collapse;width:100%}td{padding:4px 6px;vertical-align:top;
 <h2>8. Sichern und übertragen</h2>
 <ul>
 <li>Menü <kbd>Änderungen verwalten</kbd> → <kbd>Daten lokal speichern</kbd> speichert alle eigenen Daten als <b>.sbk</b>-Datei. <kbd>Export Strecke</kbd> (in der Strecke) nur diese eine.</li>
-<li>Hast du seit über 24 Stunden neue Einträge, die nicht gesichert sind, erinnert dich das Menü mit einem orangen Balken: <kbd>Jetzt sichern</kbd> antippen. Im Führerstand erscheint er nie.</li>
+<li>Hast du seit über 24 Stunden neue Einträge, die nicht gesichert sind, erinnert dich das Menü mit einem hellroten Balken: <kbd>Jetzt sichern</kbd> antippen. Im Führerstand erscheint er nie.</li>
 <li>Dort löscht <kbd>Änderungen verwerfen</kbd> nach einer Sicherheitsabfrage <b>alle eigenen Änderungen</b> und stellt den Online-Stand wieder her. Vorher sichern, rückgängig machen geht nicht. <kbd>Änderungen in App anzeigen</kbd> löscht nichts, sondern rahmt deine Änderungen <b>rot gestrichelt</b> ein: im Menü die Strecken, in der Strecke die Felder.</li>
-<li><kbd>Import</kbd> auf dem anderen Gerät: «Zusammenführen» ergänzt, «Überschreiben» ersetzt alles.</li>
+<li><kbd>Import</kbd> auf dem anderen Gerät: «Zusammenführen» ergänzt und lässt deine Gruppen stehen, «Überschreiben» ersetzt alles.</li>
 <li>iPhone: App unbedingt auf dem Home-Bildschirm installieren, sonst kann Safari die Daten nach längerer Pause löschen.</li>
 </ul>
 
 <p>Ausführlich mit Bildern: <a href="Anleitung_Anwender.pdf">Anleitung (PDF)</a>, in der App über den Info-Knopf oben rechts.</p>
-<p class="foot">Streckenbuch-App by JKvoBS. Fehler und Wünsche bitte an den Herausgeber.</p>
-<p class="foot q"><b>Quellen</b><br>Fahrplan, Zugläufe und Fahrzeiten: [1]. Namen und Standorte der Betriebspunkte: [2]. Strecken, Betriebspunkte und Schweizerkarte: [3]. Zugnummernbereiche: [4]. Höhenprofil: [2], [3], [5], [6].<br>[1] Geschäftsstelle SKI, «Fahrplan 2027 (GTFS2020)», opentransportdata.swiss, Stand 15. Dez. 2026. [Online]. Verfügbar: <a href="https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020" target="_blank" rel="noopener">https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020</a>. Zugriff: 29. Dez. 2026.<br>[2] Geschäftsstelle SKI, «Dienststellen», opentransportdata.swiss, Stand 18. Dez. 2026. [Online]. Verfügbar: <a href="https://data.opentransportdata.swiss/dataset/service-point-v2" target="_blank" rel="noopener">https://data.opentransportdata.swiss/dataset/service-point-v2</a>. Zugriff: 29. Dez. 2026.<br>[3] SBB Infrastruktur, «Streckentabellen (RADN)», Regelwerk R I-30131, Änderung 182, 21. Dez. 2026, und Änderungen 183–185, 17. Dez. 2026.<br>[4] SBB Infrastruktur, «Bezeichnung der Züge 2027», Version 20.4, 2. Nov. 2026. [Online]. Verfügbar: <a href="https://company.sbb.ch/de/bahnentwicklung/bahnbetrieb/netzzugang/trassen.html" target="_blank" rel="noopener">https://company.sbb.ch/de/bahnentwicklung/bahnbetrieb/netzzugang/trassen.html</a>. Zugriff: 29. Dez. 2026.<br>[5] OpenStreetMap-Mitwirkende, «OpenStreetMap», Lizenz ODbL, Stand 1. Jan. 2027. [Online]. Verfügbar: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">https://www.openstreetmap.org/copyright</a>. Zugriff: 1. Jan. 2027.<br>[6] Bundesamt für Landestopografie swisstopo, «swissALTI3D». [Online]. Verfügbar: <a href="https://www.swisstopo.admin.ch/de/hoehenmodell-swissalti3d" target="_blank" rel="noopener">https://www.swisstopo.admin.ch/de/hoehenmodell-swissalti3d</a>. Zugriff: 1. Jan. 2027.</p>
+<p class="foot">Streckenbuch-App LPV. Fehler und Wünsche bitte an den Herausgeber.</p>
+<p class="foot q"><b>Quellen</b><br>Fahrplan, Zugläufe und Fahrzeiten: [1]. Namen und Standorte der Betriebspunkte: [2]. Strecken, Betriebspunkte und Schweizerkarte: [3]. Zugnummernbereiche: [4]. Höhenprofil: [2], [3], [5], [6].<br>[1] Geschäftsstelle SKI, «Fahrplan 2027 (GTFS2020)», opentransportdata.swiss, Stand 15. Dez. 2026. [Online]. Verfügbar: <a href="https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020" target="_blank" rel="noopener">https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020</a>. Zugriff: 29. Dez. 2026.<br>[2] Geschäftsstelle SKI, «Dienststellen», opentransportdata.swiss, Stand 18. Dez. 2026. [Online]. Verfügbar: <a href="https://data.opentransportdata.swiss/dataset/service-point-v2" target="_blank" rel="noopener">https://data.opentransportdata.swiss/dataset/service-point-v2</a>. Zugriff: 29. Dez. 2026.<br>[3] SBB Infrastruktur, «Streckentabellen (RADN)», Regelwerk R I-30131, Änderung 182, 21. Dez. 2026, und Änderungen 183–185, 17. Dez. 2026.<br>[4] SBB Infrastruktur, «Bezeichnung der Züge 2027», Version 20.4, 2. Nov. 2026. [Online]. Verfügbar: <a href="https://company.sbb.ch/de/bahnentwicklung/bahnbetrieb/netzzugang/trassen.html" target="_blank" rel="noopener">https://company.sbb.ch/de/bahnentwicklung/bahnbetrieb/netzzugang/trassen.html</a>. Zugriff: 29. Dez. 2026.<br>[5] OpenStreetMap-Mitwirkende, «OpenStreetMap», Lizenz ODbL, Stand 1. Jan. 2027. [Online]. Verfügbar: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">https://www.openstreetmap.org/copyright</a>. Zugriff: 1. Jan. 2027.<br>[6] Bundesamt für Landestopografie swisstopo, «swissALTI3D». [Online]. Verfügbar: <a href="https://www.swisstopo.admin.ch/de/hoehenmodell-swissalti3d" target="_blank" rel="noopener">https://www.swisstopo.admin.ch/de/hoehenmodell-swissalti3d</a>. Zugriff: 1. Jan. 2027.<br><br>© J. Kaufmann, LPV BLS</p>
 </main></body></html>

@@ -1,4 +1,4 @@
-const VER='0.8.0';   // Version der App; setzt tools/build_release.py, zusammen mit der im service-worker.js
+const VER='0.9.0';   // Version der App; setzt tools/build_release.py, zusammen mit der im service-worker.js
 const EINREICHEN='https://script.google.com/macros/s/AKfycbwMucMA7UEbzYPUDrl07iJY85dbrAdIEubiU0VqcXGNFNx6_istM3qTsczRi3Untr4N/exec';   // Adresse der Google-Web-App (https://script.google.com/macros/s/…/exec), siehe drive/Code.gs. Darf öffentlich sein: Man kann dort nur Strecken abgeben, nichts lesen oder ändern. Leer = Einreichen ausgeschaltet
 const F=['einfahrt','abschnE','betriebspunkt','halteort','abschnA','ausfahrt','bemerkung'],H=['Einfahrt','Abschnitt einfahrseitig','Betr. Punkt','Halteort','Abschnitt ausfahrseitig','Ausfahrt','Bemerkung'],WD=[14,9,16,13,9,15,24],FL=['einfahrt','abschnE','halteort','abschnA','ausfahrt','bemerkung'];
 const CH='<svg viewBox="0 0 32 21" width="22" height="15" style="vertical-align:-2px"><path d="M0.4,17.2L1.4,14.5L3.4,11.3L4.0,9.2L5.6,7.9L7.2,6.2L7.5,3.5L11.1,2.6L14.4,2.9L17.4,2.3L18.5,0.4L19.8,1.5L22.4,1.9L25.0,3.5L25.4,5.5L24.5,7.5L25.2,7.9L27.2,8.0L31.1,9.0L31.4,10.1L31.3,12.3L29.1,12.5L28.7,16.0L23.9,14.7L22.2,15.7L21.2,20.2L19.5,18.0L17.4,16.0L15.2,16.0L12.7,19.3L8.7,19.7L6.8,18.0L6.2,14.6L4.1,14.5L2.1,15.5Z" fill="#c8102e"/></svg>',MR=1.425;   // MR = Seitenverhaeltnis von karte.jpg
@@ -6,6 +6,7 @@ const SIG='<svg class="sgi" viewBox="0 0 24 52" width="12" height="26" aria-hidd
 // Info-Knopf in jeder Kopfzeile ausser im Führerstand, immer ganz rechts: öffnet die Anleitung. Die Einzeldatei am PC hat das PDF nicht dabei und nimmt das veröffentlichte
 const PDF=(window.EMBED?'https://juliankaufmann.github.io/Streckenbuch-App_public/':'')+'Anleitung_Anwender.pdf';
 const INFO=`<a class="info" href="${PDF}" target="_blank" rel="noopener" title="Anleitung (PDF)" aria-label="Anleitung öffnen"><svg viewBox="0 0 40 40" width="38" height="38"><rect width="40" height="40" rx="2.6" fill="#2d327d"/><circle cx="20" cy="20" r="15" fill="#fff"/><g fill="#2d327d"><circle cx="20" cy="10.5" r="3.2"/><path d="M17.2 15.1h5.6v15.5h-5.6z"/><rect x="14.6" y="15.1" width="6" height="1.3" rx=".65"/><rect x="14.6" y="29.9" width="10.9" height="1.3" rx=".65"/></g></svg></a>`;
+const NACHT=()=>`<button data-a="night" title="Nachtmodus" aria-label="Nachtmodus" aria-pressed="${!!S.night}"><svg class="mond" viewBox="0 0 22 22"><path d="M18.5 13.5A8 8 0 1 1 8.5 3.5A6.5 6.5 0 0 0 18.5 13.5Z"/></svg></button>`;
 const SAT='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="6" height="6" transform="rotate(45 12 12)"/><path d="M4 4l4 4M16 16l4 4M5 12a7 7 0 0 1 7-7M2 12a10 10 0 0 1 10-10"/></svg>';
 const CC0={col:{o:'#ffb300',g:'#7ddc7d',r:'#ff6b6b',m:'#c77dff',b:'#6bb5ff'},kw:{o:['!','Bremsprobe','Langsamfahrt','Handweiche','Flugschnee','Kein ASig','Kein Ausfahrsignal','2. Abschnitt','Auf den rechten Gleisen','Gefährlich','Handweichenbereich','Letzte W','Pfeiftafel','ZUB','Zwerg'],g:['Y','FSM','ASig','Eigenes VS','ASig ≠ VS','**','** zu 3. Abschnitt','** zu Ausfahrt','+1Abschnitt','1. Abschnitt','2x FSM','3. Abschnitt','ASig steht für sich','ASig≠ VS','Abschn. Einfahrt','Deck. E.P.','DS* an Tunneldecke','ESig ≠ VS','Gl.2 Gruppensignal','Gruppensignal','Im2','Sperrsignal','Spw.','VS für Block'],r:['km','V-Schwelle','Bue','200m n. ESig','30 a.P.','50 a.P.','Asig R','DKW','EinfW','EVorSig Bremsen','K im Tunnel','km 101.0','Km 87.4','kmkm','Wäudli 100'],m:['GSM R','GSM-R','Public'],b:[]},nm:{o:'Hinweise und Gefahren',g:'Signale und Infos zu Signalen',r:'Geschwindigkeitsschwellen',m:'Funk (GSM-R, Public)',b:'Weiteres'}};
 const $=s=>document.querySelector(s),E=t=>document.createElement(t),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -18,11 +19,11 @@ const RXC=()=>{const k=JSON.stringify(S.cc.kw);if(k==rxk)return rxc;rxk=k;const 
 const hl=t=>{const R=RXC();if(!R.re)return esc(t);let o='',i=0;for(const m of t.matchAll(R.re)){const g=m.findIndex((x,j)=>j>0&&x!==undefined);o+=esc(t.slice(i,m.index))+sp(m[0],R.cs[g-1]);i=m.index+m[0].length}return o+esc(t.slice(i))};
 const KWV=3,fmt=v=>hl(txt(v)),azf=v=>{const t=txt(v).trim();return t&&!/^-+$/.test(t)?sp(t,'g'):esc(t)};   // Farben nur aus den Schlagwörtern; AbschnE/AbschnA grün, sobald etwas drinsteht
 const J=async f=>window.EMBED?window.EMBED[f]:await(await fetch(f)).json();
-let db,S={kl:{},rtyp:{},wtyp:{},radj:new Map(),base:{routes:[],bps:{}},mine:{},pend:{},sel:[],hs:[],info:{},xy:{},radn:{},bps:{},nodes:new Set(),adj:new Map(),zg:{p:[],z:{}},zb:[],msel:[],mrev:false,zq:'',cc:null,am:'aus',gs:'',gc:'g0',names:false,z:100,routes:[],favs:[],ztyp:{},didok:{},fz:{},q:'',sort:'buch',onlyFav:false,night:false,map:false},cur=null,idx=0,edit=false,cab=false,timer=null;
+let db,S={zu:[],kl:{},rtyp:{},wtyp:{},radj:new Map(),base:{routes:[],bps:{}},mine:{},pend:{},sel:[],hs:[],info:{},xy:{},radn:{},bps:{},nodes:new Set(),adj:new Map(),zg:{p:[],z:{}},zb:[],msel:[],mrev:false,zq:'',cc:null,am:'aus',gs:'',gc:'g0',names:false,z:100,routes:[],favs:[],ztyp:{},didok:{},fz:{},q:'',sort:'buch',onlyFav:false,night:false,map:false},cur=null,idx=0,edit=false,cab=false,timer=null;
 const dbo=()=>new Promise(r=>{const q=indexedDB.open('sbk',1);q.onupgradeneeded=()=>q.result.createObjectStore('kv');q.onsuccess=()=>r(q.result)});
 const get=k=>new Promise(r=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>r(q.result)});
 const put=(k,v)=>new Promise(r=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=r});
-const save=auto=>{S.mine=diff();bkTick(auto);return put('mine',S.mine)},clone=o=>JSON.parse(JSON.stringify(o));
+const save=auto=>{S.mine=diff();bkTick(auto);return put('mine',S.mine)},clone=o=>o===undefined?o:JSON.parse(JSON.stringify(o));
 const lks=s=>s.links||(s.link?[{t:s.link,z:s.ziel||s.link}]:[]);
 //CORE  Zentraler Betriebspunkt-Speicher: Einfahrseite pro Herkunft, Kern (Halteort) pro Herkunft, Ausfahrseite pro Ausfahrrichtung
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
@@ -84,6 +85,7 @@ function pathV7(routes,bps,fresh,log){const keysOf=it=>[it.r,it.e,it.a].filter(B
 function typV8(bps){   // v7->v8: Typ (Bahnhof/Haltestelle) neu aus dem RADN, wo der gespeicherte Wert noch der aus dem Word ist (von Hand geänderte Typen bleiben)
  let n=0;for(const[key,o]of Object.entries(bps)){if(/·[EA]$/.test(key)||!o.typ)continue;const k=o.betriebspunkt,w=S.wtyp[k],t=S.rtyp?.[k];if(t&&w&&o.typ==w&&t!=w){o.typ=t;n++}}return n}
 // ---- Zwei Ebenen: Online-Stand (für alle gleich, S.base) + eigene Änderungen (nur auf dem Gerät, S.mine)
+const OG='Ohne Gruppe';   // Eigene Gruppierungen angelegt (S.og): Das Gerät merkt sich die Gruppe jeder Strecke selbst (og). Eine neue Online-Strecke kommt dann unter «Ohne Gruppe» statt in ihre Standard-Gruppe
 const RP=['name','group','direction','nums','halte','sw'],same=(a,b)=>JSON.stringify(a??'')===JSON.stringify(b??'');   // RP = Streckendaten, die man selbst ändern kann
 function diff(){   // eigene Änderungen = Unterschied zwischen dem angezeigten Stand und dem Online-Stand; pro Feld wird der Online-Wert zur Zeit der Bearbeitung gemerkt
  const B=S.base,o={v:12,routes:{}
@@ -91,6 +93,7 @@ function diff(){   // eigene Änderungen = Unterschied zwischen dem angezeigten 
  for(const r of S.routes){const b=bi.get(r.id);if(!b){o.routes[r.id]={own:clone(r)};continue}const d={};
   for(const p of RP)if(!same(r[p],b[p]))(d.p||(d.p={}))[p]=clone(r[p]);if(!same(r.items,b.items))d.items=clone(r.items);if(d.p||d.items)o.routes[r.id]=d}
  for(const b of B.routes)if(!ids.has(b.id))o.del.push(b.id);
+ if(S.og)o.og=Object.fromEntries(S.routes.filter(r=>!r.auto).map(r=>[r.id,r.group]));
  for(const[k,x]of Object.entries(S.bps)){const b=B.bps[k];if(!b){if(k.endsWith('·T')||Object.entries(x).some(([f,v])=>f!='betriebspunkt'&&f!='typ'&&txt(v).trim()))o.bps[k]={full:clone(x)};continue}   /* leere Einträge braucht man nicht zu speichern */const fs={};
   for(const f of new Set([...Object.keys(x),...Object.keys(b)])){if(f=='cf'||same(x[f],b[f]))continue;const q=S.pend[k+'|'+f],was=old[k]?.f?.[f];
    fs[f]=q?(same(x[f],q.shown)?q.o:{v:clone(x[f]),b:clone(b[f]??'')})   // offener Konflikt: unverändert lassen bzw. gelöst
@@ -106,11 +109,11 @@ function overlay(m){   // angezeigter Stand = Online-Stand + eigene Änderungen.
    o[f]=clone(sh);o.cf.push(f);S.pend[k+'|'+f]={o:q,shown:clone(sh)};n++}
   if(!o.cf.length)delete o.cf}
  const R=m.routes||{},del=new Set(m.del||[]),rs=[];
- for(const b of B.routes){if(del.has(b.id))continue;const d=R[b.id],r=clone(b);if(d?.p)Object.assign(r,clone(d.p));if(d?.items)r.items=clone(d.items);rs.push(r)}
+ for(const b of B.routes){if(del.has(b.id))continue;const d=R[b.id],r=clone(b);if(d?.p)Object.assign(r,clone(d.p));if(d?.items)r.items=clone(d.items);if(m.og)r.group=m.og[b.id]??OG;rs.push(r)}
  for(const[id,d]of Object.entries(R))if(d.own&&!rs.some(r=>r.id==id))rs.push(clone(d.own));
  for(const r of rs)for(const it of r.items||[])if(it.r)for(const[p,k]of[['r',it.r],['e',it.e],['a',it.a]])if(k&&!bps[k])bps[k]=PREC(k.split('·')[0],p,S.typ?.[k.split('·')[0]]||'B');   // eigene Strecke zeigt auf einen Eintrag, den es online nicht mehr gibt: leer neu anlegen
  if(m.order){const ix=new Map(m.order.map((id,i)=>[id,i]));rs.sort((a,b)=>(ix.get(a.id)??1e9)-(ix.get(b.id)??1e9))}   // neue Online-Strecken kommen ans Ende ihrer Gruppe
- S.routes=rs;S.bps=bps;S.mine=m;return n}
+ S.routes=rs;S.bps=bps;S.mine=m;S.og=!!m.og;return n}
 const plainB=b=>{for(const o of Object.values(b||{}))for(const f of FL)if(Array.isArray(o[f]))o[f]=txt(o[f]);return b};   // Word-Farben am Eintrag weglassen (v9->v10): Farben kommen nur noch aus den Schlagwörtern
 const plainMine=m=>{for(const x of Object.values(m?.bps||{})){if(x.full)plainB({x:x.full});for(const[f,q]of Object.entries(x.f||{}))if(FL.includes(f)){q.v=txt(q.v);q.b=txt(q.b)}}return m};
 function typV10(b){   // Typ (Bahnhof/Haltestelle) gilt pro Betriebspunkt: eigener Eintrag «K·T», sobald er vom RADN/Word-Typ abweicht
@@ -150,9 +153,11 @@ const usage=()=>{const m=new Map();for(const r of S.routes)for(const it of r.ite
 const mkItems=(rows,id,dir)=>{const ks=rows.map(p=>p.sep!=null?null:p.k);return rows.map((p,i)=>{if(p.sep!=null)return{sep:p.sep};const K=keysFor(ks,i,id,dir);for(const pt of'rea')ensureP(K[pt],p.k,pt);return K})};
 const findRoute=(id,k)=>{const r=S.routes.find(x=>x.id==id);if(r)return r;const p=id.split('-'),a=p[0],b=p.at(-1);let best=null;   // Verknüpfung auf einen Teil einer bestehenden Strecke
  for(const x of S.routes){if(x===cur)continue;const ks=view(x).map(s=>s.betriebspunkt),i=ks.includes(a)?ks.indexOf(a):ks.indexOf(k),j=ks.lastIndexOf(b);if(i>=0&&j>i&&(!best||j-i<best.d))best={r:x,d:j-i}}return best?.r};
-const mk=id=>({id,name:id.split('-').join(' → '),direction:'',group:'Eigene',nums:[],items:[]});
+const mk=id=>({id,name:id.split('-').join(' → '),direction:'',group:OG,nums:[],items:[]});
+const AG=['Über Karte','Über Zugnummer'],grp0=r=>r.auto=='karte'?AG[0]:r.auto=='zug'?AG[1]:OG;   // von der App selbst angelegte Gruppen; grp0 = Gruppe einer Strecke ohne jede Gruppierung
+const gruppen=l=>{const z=g=>g==OG?2:AG.includes(g)?1:0;return[...new Set(l)].sort((a,b)=>z(a)-z(b))};   // wie im Streckenbuch, danach «Über …», «Ohne Gruppe» immer zuunterst
 const dg=E('dialog'),dm=E('dialog');document.body.append(dg,dm);
-const wire=d=>{const f=d.querySelector('form');f.onsubmit=e=>e.preventDefault();f.onkeydown=e=>{if(e.key=='Enter'&&!['TEXTAREA','BUTTON'].includes(e.target.tagName)&&!e.target.dataset.noenter){e.preventDefault();d.querySelector('button').click()}};f.querySelectorAll('button').forEach(b=>{b.type='button';b.onclick=()=>d.close(b.value)})};
+const wire=d=>{const f=d.querySelector('form');f.onsubmit=e=>e.preventDefault();f.onkeydown=e=>{if(e.key=='Enter'&&!['TEXTAREA','BUTTON'].includes(e.target.tagName)&&e.target.dataset.noenter==null){e.preventDefault();d.querySelector('form>div:last-child button').click()}};f.querySelectorAll('button').forEach(b=>{b.type='button';b.onclick=()=>d.close(b.value)})};
 const modal=(msg,inp,btns,html='')=>new Promise(r=>{dm.innerHTML=`<form><p>${esc(msg).replace(/\n/g,'<br>')}</p>${inp!=null?`<input name="v" value="${esc(inp)}">`:''}${html}<div>${btns.map(([l,v,c,aus])=>`<button value="${v}"${c?` class="${c}"`:''}${v=='x'&&c?' autofocus':''}${aus?' disabled':''}>${l}</button>`).join('')}</div></form>`;wire(dm);dm.returnValue='';dm.onclose=()=>{const f=new FormData(dm.querySelector('form'));r({v:dm.returnValue,f:Object.fromEntries(f),all:f})};dm.showModal()});
 const ask=async(m,d='')=>{const x=await modal(m,d,[['OK','ok'],['Abbrechen','x']]);return x.v=='ok'?(x.f.v||'').trim():null};
 const yes=async m=>(await modal(m,null,[['OK','ok'],['Abbrechen','x']])).v=='ok',note=m=>modal(m,null,[['OK','ok']]);
@@ -164,6 +169,11 @@ function bkTick(auto){const b=S.bk;if(!b)return;const s=ownSig(S.mine);if(auto&&
 const ccSig=c=>JSON.stringify([c.col,c.kw]),bkOffen=()=>!!S.bk?.t||ccSig(S.cc)!=ccSig(S.std)&&S.bk?.cc!=ccSig(S.cc);   // ungesichert: Einträge und Strecken (t) oder eigene Hervorhebungen (cc)
 const bkDone=()=>{S.bk={sig:ownSig(diff()),t:0,cc:ccSig(S.cc)};return put('bk',S.bk)};
 const bkWarn=()=>S.bk?.t&&Date.now()-S.bk.t>BKH?'<div class="bkw"><span>⚠ Neue Einträge seit über 24 h nicht gesichert</span><button data-a="bksave">Jetzt sichern</button></div>':'';   // nur im Menü, nie im Führerstand
+// ---- Neue Version: Der Service Worker lädt sie im Hintergrund vollständig und ersetzt erst dann die alte im Speicher. Liegt dort nur noch eine andere Version als die laufende, zeigt das Hauptmenü den Balken (nie in der Strecke oder im Führerstand). Neu gestartet wird nur auf Knopfdruck
+const SW=location.protocol.startsWith('http')&&navigator.serviceWorker||null;   // Einzeldatei am PC: keiner
+const nvBar=()=>S.nv?'<div class="bkw nvw"><span>Neue Version bereit</span><button data-a="nvstart">Jetzt neu starten</button></div>':'';
+const nvPruef=()=>caches.keys().then(l=>{const k=l.filter(x=>x.startsWith('sbk-'));if(!k.length||k.includes('sbk-'+VER))return;S.nv=true;const n=$('#nv');if(n)n.innerHTML=nvBar()}).catch(()=>{});
+const nvSuch=()=>{nvPruef();SW.getRegistration().then(r=>r?.update()).catch(()=>{})};   // ohne Netz passiert einfach nichts
 async function init(){
  db=await dbo();
  const L=[['didok','didok.json'],['fz','fahrzeiten.json'],['hs','karte.json'],['info','strecken_info.json'],['xy','koordinaten.json'],['radn','radn_strecken.json'],['rtyp','radn_typ.json'],['zg','zuege.json'],['zb','zug_bereiche.json'],['hpd','profil.json']];
@@ -188,7 +198,7 @@ async function init(){
  S.dev=!!window.HERAUSGEBER;S.inbox=(await get('inbox'))||[];
  if(dmv&&dmv<12&&S.inbox.length){S.inbox=feldV12(S.inbox);if(dmv<11)S.inbox=S.inbox.map(e=>({...e,data:haltV11(e.data.routes,e.data.bps)}));await put('inbox',S.inbox)}   // Eingang ebenfalls umstellen
 
- for(const k of['favs','ztyp'])S[k]=(await get(k))||S[k];S.night=!!(await get('night'));S.names=!!(await get('names'));const cs=ccOk(await get('cc')),cb=ccOk(await get('ccb'))||ccOk(CC0);S.std=ccOk(on?.cc)||(cs?cb:ccOk(CC0));S.cc={...clone(cs||S.std),nm:CC0.nm};if(cs){ccDiff(cb,S.std,1);await ccSave()}   // neuer Standard: kommt an, ausser wo man selbst etwas geändert hat
+ for(const k of['favs','ztyp','zu'])S[k]=(await get(k))||S[k];S.night=!!(await get('night'));S.names=!!(await get('names'));const cs=ccOk(await get('cc')),cb=ccOk(await get('ccb'))||ccOk(CC0);S.std=ccOk(on?.cc)||(cs?cb:ccOk(CC0));S.cc={...clone(cs||S.std),nm:CC0.nm};if(cs){ccDiff(cb,S.std,1);await ccSave()}   // neuer Standard: kommt an, ausser wo man selbst etwas geändert hat
  
  const a=$('#app');a.onclick=click;
  const lpC=()=>{if(lp){clearTimeout(lp.t);lp=null}};
@@ -207,10 +217,12 @@ async function init(){
  else if(S.mig10)note(
 'Neue Version: Farben kommen nur noch aus den Schlagwörtern (Bearbeiten → Hervorheben) und gelten überall. Die Abschnitte einfahr- und ausfahrseitig sind grün, sobald etwas drinsteht. Bahnhof/Haltestelle gilt für den ganzen Betriebspunkt. Alternativwege lassen sich in der Tabelle antippen (⇄). Neu: «Änderung einreichen».');
  else if(nk&&nk!=pn)note(`Online ${nk==1?"wurde 1 Wert":"wurden "+nk+" Werte"} geändert, die du selbst überschrieben hast. Sie sind im Bearbeiten-Modus orange: dein Wert oben, der neue Online-Wert darunter. Lass den richtigen stehen.`);put('pn',nk);
- if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('service-worker.js');navigator.storage?.persist?.();
+ if(SW){SW.addEventListener('controllerchange',()=>{const w=SW.controller;if(w)w.onstatechange=nvPruef;nvPruef()});document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')nvSuch()});SW.register('service-worker.js').catch(()=>{});nvPruef()}   // suchen beim Start (macht der Browser) und jedes Mal, wenn die App wieder hervorgeholt wird. Der Wechsel wird gemeldet, bevor der alte Speicher gelöscht ist, darum zusätzlich onstatechange
+ navigator.storage?.persist?.();
 }
+const hhSetz=()=>document.documentElement.style.setProperty('--hh',($('#app>header')?.offsetHeight||0)+'px'),hhWache=window.ResizeObserver&&new ResizeObserver(hhSetz);   // --hh = Höhe der Kopfzeile; der Spaltenkopf klebt genau darunter
 function render(){if(pfS!==cur?.id){pfS=cur?.id;S.prof=false}   // jede Strecke beginnt mit der Tabelle, «Profil» gilt nur für die offene Strecke
- if(hcur!==cur){HS=[];FS=[];S.sel=[];hcur=cur}const a=$('#app');a.className=(cab?'cab ':'')+(S.night?'night ':'')+(cur?'':S.map?'karte':'home');a.innerHTML=cur?route():S.map?mapv():home();document.documentElement.style.setProperty('--hh',($('header')?.offsetHeight||0)+'px');for(const[k,v]of Object.entries(S.cc.col))document.documentElement.style.setProperty('--c'+k,v);
+ if(hcur!==cur){HS=[];FS=[];S.sel=[];hcur=cur}const a=$('#app');a.className=(cab?'cab ':'')+(S.night?'night ':'')+(cur?'':S.map?'karte':'home');a.innerHTML=cur?route():S.map?mapv():home();hhSetz();hhWache?.disconnect();hhWache?.observe($('#app>header'));$('meta[name=theme-color]')?.setAttribute('content',S.night?'#000000':'#ffffff');for(const[k,v]of Object.entries(S.cc.col))document.documentElement.style.setProperty('--c'+k,v);
  const hp=$('table.hp');if(hp)hpMalen(hp);
  if(!cur&&S.map)zoomBind($('.mp'),()=>S.z,z=>S.z=z);
  if(cur){const t=$('.tbl');let x0=0;t.ontouchstart=e=>x0=e.touches[0].clientX;t.ontouchend=e=>{if(!cab)return;const d=e.changedTouches[0].clientX-x0;if(d<-60)hand(idx+1);if(d>60)hand(idx-1)};if(cab||timer)go(idx);else if($('.hpn'))go(idx,false)}lage()}
@@ -219,7 +231,7 @@ const imHp=e=>!!e?.closest('.hpt'),zurZeile=e=>{if(!imHp(e))return e.scrollIntoV
 let breit=innerWidth,oben=null;const gelb=()=>{const e=$('tr.act'),r=e?.getBoundingClientRect();return!!r&&(imHp(e)?r.top+20:r.bottom)>kopfU()&&r.top<innerHeight},kopfU=()=>$('th')?.getBoundingClientRect().bottom||0;
 function merken(e){if(innerWidth!=breit)return;const m=e.target;if(m.classList?.contains('mp')){m.mitte=mapPt(m,m.clientWidth/2,m.clientHeight/2);return}lage()}
 function lage(){if(cur){const u=kopfU();oben={g:gelb(),i:[...document.querySelectorAll('tr[data-i]')].find(t=>t.getBoundingClientRect().bottom>u+1)?.dataset.i}}}
-function gedreht(){document.documentElement.style.setProperty('--hh',($('header')?.offsetHeight||0)+'px');if(innerWidth==breit)return;breit=innerWidth;   // nur die Höhe anders = Tastatur
+function gedreht(){hhSetz();if(innerWidth==breit)return;breit=innerWidth;   // nur die Höhe anders = Tastatur
  for(const m of document.querySelectorAll('.mp'))if(m.mitte){const w=m.querySelector('.mw');m.scrollLeft=m.mitte[0]*w.offsetWidth-m.clientWidth/2;m.scrollTop=m.mitte[1]*w.offsetWidth-m.clientHeight/2}
  if(cur&&hpAn()){const o=oben;render();oben=o}   // Profil neu zeichnen, quer steht es neben der Tabelle
  if(!cur||!oben)return;const f=document.activeElement;if(f?.isContentEditable)f.scrollIntoView({block:'center'});else if(oben.g&&$('tr.act'))zurZeile($('tr.act'));else{const t=$(`tr[data-i="${oben.i}"]`);if(t)scrollBy(0,t.getBoundingClientRect().top-kopfU())}}
@@ -228,17 +240,20 @@ const mapRe=()=>{const m=$('.mp'),x=m?.scrollLeft,y=m?.scrollTop;render();const 
 const eigenF=(k,f)=>{const x=S.mine.bps?.[k];return!!x&&(x.full?!!txt(x.full[f]).trim():f in(x.f||{}))};
 const eigenZ=(it,f)=>it.sep!=null?false:f=='betriebspunkt'?['betriebspunkt','typ','note'].some(g=>S.mine.bps?.[it.r]?.f&&eigenF(it.r,g))||eigenF(it.r,'note')||!!S.mine.bps?.[it.r.split('·')[0]+'·T']:eigenF((FP[f]&&it[FP[f]])||it.r,f);   // Feld f der Zeile it
 const eigenN=r=>{const b=S.base.routes.find(x=>x.id==r.id);if(!b||!S.mine.routes?.[r.id]?.items)return()=>false;const kz=i=>i.sep!=null?'='+i.sep:(S.base.bps[i.r]||S.bps[i.r])?.betriebspunkt,h=new Set(b.items.map(kz));return it=>!h.has(kz(it))};   // Zeile, die es online nicht gibt
-const eigenS=r=>{const d=S.mine.routes?.[r.id];return!!d&&!d.own?.auto||(r.items||[]).some(it=>F.some(f=>eigenZ(it,f)))};
+const nurG=d=>!d.own&&!d.items&&Object.keys(d.p||{}).join()=='group';   // an der Strecke ist nur die Gruppe anders
+const eigenS=(r,ein)=>{const d=S.mine.routes?.[r.id];return!!d&&!d.own?.auto&&!(ein&&nurG(d))||(r.items||[]).some(it=>F.some(f=>eigenZ(it,f)))};
 function zeigBar(){if(!S.zeig||cab)return'';const m=S.mine,l=[];let t='Deine eigenen Änderungen sind rot gestrichelt eingerahmt.';
  if(cur){const d=m.routes?.[cur.id];if(d?.own&&!d.own.auto)l.push('Eigene Strecke, online gibt es sie nicht.');if(d?.items)l.push('Betriebspunkte ergänzt, gelöscht oder verschoben.');const p=Object.keys(d?.p||{}).map(k=>({name:'Name',group:'Gruppe',direction:'Richtung',nums:'Streckennummern',sw:'Alternativweg'}[k])).filter(Boolean);if(p.length)l.push('Geändert: '+p.join(', ')+'.');if(!eigenS(cur))t='In dieser Strecke hast du nichts geändert.'}
- else{const w=(m.del||[]).map(id=>S.base.routes.find(r=>r.id==id)?.name).filter(Boolean);if(w.length)l.push('Gelöscht: '+w.join(', ')+'.');if(ccSig(S.cc)!=ccSig(S.std))l.push('Eigene Hervorhebungen (Bearbeiten → Hervorheben).')}
+ else{const w=(m.del||[]).map(id=>S.base.routes.find(r=>r.id==id)?.name).filter(Boolean);if(w.length)l.push('Gelöscht: '+w.join(', ')+'.');if(ccSig(S.cc)!=ccSig(S.std))l.push('Eigene Hervorhebungen (Bearbeiten → Hervorheben).');if(m.og||Object.values(m.routes||{}).some(d=>d.p&&'group'in d.p))l.push('Eigene Gruppierungen (Gruppieren).')}
  return`<div class="zeig"><span><b>${t}</b>${l.map(x=>'<br>'+esc(x)).join('')}</span><button data-a="zeigaus">Ausblenden</button></div>`}
 const item=r=>`<div class="rt${S.zeig&&eigenS(r)?' ae':''}"><button data-o="${esc(r.id)}">${esc(r.name)}<small>${esc(r.group)} ${r.nums?.length?'['+r.nums.join(', ')+']':''} ${r.direction?'· Richtung '+esc(r.direction):''}</small></button><button data-f="${esc(r.id)}">${S.favs.includes(r.id)?'★':'☆'}</button></div>`;
 function list(){const q=S.q.toLowerCase(),rs=S.routes.filter(r=>(!S.onlyFav||S.favs.includes(r.id))&&(!q||(r.name+' '+r.group+' '+(r.nums||[]).join(' ')).toLowerCase().includes(q)));
  const fv=rs.filter(r=>S.favs.includes(r.id));let h=fv.length&&!S.onlyFav?'<h3>★ Favoriten</h3>'+fv.map(item).join(''):'';
- if(S.sort=='az')return h+'<h3>Alle Strecken</h3>'+[...rs].sort((a,b)=>a.name.localeCompare(b.name)).map(item).join('');
- const gs=[...new Set(rs.map(r=>r.group))].sort((a,b)=>(/^Über /.test(a)?1:0)-(/^Über /.test(b)?1:0));for(const g of gs){h+=`<h3>${esc(g)}</h3>`+rs.filter(r=>r.group==g).map(item).join('')}return h}
-const home=()=>`<header><b class="h1">Streckenbuch-App by JKvoBS<small>${S.dev?"Herausgeber · ":""}V ${VER}</small></b><input id="q" placeholder="Strecke suchen (Name, Nummer) …" value="${esc(S.q)}"><input id="zn" type="search" inputmode="numeric" autocomplete="off" placeholder="Zugnummern-Tool …" value="${esc(S.zq)}"><button data-a="fav">${S.onlyFav?'★ nur':'☆ alle'}</button><button data-a="sort">${S.sort=='az'?'A–Z':'Buch'}</button><button data-a="map">${CH} Karte</button><button data-a="newr">Neu</button><button data-a="grp">Gruppieren</button><button data-a="imp">Import</button><button data-a="verw" title="Lokal speichern, einreichen, anzeigen oder verwerfen">Änderungen verwalten</button>${S.dev?`<button data-a="inbox">Eingang${S.inbox.filter(x=>!x.done).length?' ('+S.inbox.filter(x=>!x.done).length+')':''}</button><button data-a="publ">Veröffentlichen …</button>`:''}<button data-a="night">🌙</button>${INFO}</header>${zeigBar()}<div id="bk">${bkWarn()}</div><div id="zs">${zsug()}</div><div id="ls">${list()}</div><p class="src"><b>Hilfsmittel – massgebend sind die offiziellen Unterlagen.</b></p>`;
+ if(S.sort=='az')return h+`<h3>${S.onlyFav?'★ Favoriten':'Alle Strecken'}</h3>`+[...rs].sort((a,b)=>a.name.localeCompare(b.name)).map(item).join('');
+ const alle=q||S.onlyFav||S.zeig;   // gesuchte, Favoriten und eigene Änderungen immer zeigen, auch aus zugeklappten Gruppen
+ for(const g of gruppen(rs.map(r=>r.group))){const L=rs.filter(r=>r.group==g),zu=!alle&&S.zu.includes(g),t=`${esc(g)} <small>(${L.length})</small>`;
+  h+=(alle?`<h3>${t}</h3>`:`<h3 class="gr"><button data-g="${esc(g)}" aria-expanded="${!zu}"><span>${t}</span></button></h3>`)+(zu?'':L.map(item).join(''))}return h}
+const home=()=>`<header><span class="lsig" role="img" aria-label="SEV-LPV"></span><b class="h1"><span class="ltx" role="img" aria-label="Lokpersonal"></span><span class="ti"><span class="tt">Streckenbuch-App</span><small>${S.dev?"Herausgeber, ":""}V ${VER}</small></span></b><input id="q" placeholder="Strecke suchen …" value="${esc(S.q)}"><input id="zn" type="search" inputmode="numeric" autocomplete="off" placeholder="Zugnummern-Tool" value="${esc(S.zq)}"><button data-a="fav" class="${S.onlyFav?'an':''}" title="Nur Favoriten zeigen" aria-label="Nur Favoriten" aria-pressed="${!!S.onlyFav}">${S.onlyFav?'★':'☆'}</button><button data-a="sort" class="${S.sort=='az'?'an':''}" title="Alphabetisch statt nach Gruppen" aria-pressed="${S.sort=='az'}">A–Z</button><button data-a="map">${CH} Karte</button><button data-a="newr">Neu</button><button data-a="grp">Gruppieren</button><button data-a="imp">Import</button><button data-a="verw" title="Lokal speichern, einreichen, anzeigen oder verwerfen">Änderungen verwalten</button>${S.dev?`<button data-a="inbox">Eingang${S.inbox.filter(x=>!x.done).length?' ('+S.inbox.filter(x=>!x.done).length+')':''}</button><button data-a="publ">Veröffentlichen …</button>`:''}${NACHT()}${INFO}</header><div id="nv">${nvBar()}</div>${zeigBar()}<div id="bk">${bkWarn()}</div><div id="zs">${zsug()}</div><div id="ls">${list()}</div><p class="src"><b>Hilfsmittel – massgebend sind die offiziellen Unterlagen.</b><span class="cr">© J. Kaufmann, LPV BLS</span></p>`;
 const mainKs=rows=>{const i=rows.findIndex(x=>x.sep!=null&&/^(Abzweig|Alternative)/.test(x.sep));return(i<0?rows:rows.slice(0,i)).filter(x=>x.k).map(x=>x.k)};   // Betriebspunkte der Hauptstrecke (ohne Abzweige)
 const mlab=n=>{const e=S.info[n];return n+(e?'  '+e.a+' – '+e.b:'')};
 const mwW=z=>`calc(min(100%,(var(--vh,100vh) - var(--mh,130px))*${MR})*${z/100})`;
@@ -334,7 +349,7 @@ function hpUm(n,L,C){   // Name und Länge in kurze Zeilen brechen, «Hondrich-t
 function route(){const z=S.zeig&&!cab,neu=z?eigenN(cur):null,ae=(it,f)=>z&&eigenZ(it,f)?' ae':'',r=cur,sl=S.sel,st=view(r),al=altsFor(r),one=sl.length==1&&st[sl[0]]&&st[sl[0]].sep==null,u=edit?usage():null;
  const rt=edit?`<span class="rowt"><button data-a="undo"${HS.length?'':' disabled'} title="Rückgängig">↶</button><button data-a="redo"${FS.length?'':' disabled'} title="Wiederholen">↷</button><button data-a="addrow">+ Zeile</button>${sl.length?`<button data-a="clr" title="Auswahl aufheben">✕ ${sl.length} gewählt</button><button data-a="up" title="Nach oben">▲</button><button data-a="dn" title="Nach unten">▼</button>${one?`<select id="rt"><option value="B"${st[sl[0]].typ=='B'?' selected':''}>Bahnhof</option><option value="H"${st[sl[0]].typ!='B'?' selected':''}>Haltestelle</option></select>`:''}<button data-a="rdup">Duplizieren</button><button data-a="rdel">Löschen</button>`:''}</span>`:'';
  const hn=hpNeben(),hp=hpAn()?hpTab(st,r,hn):'';   // '' = aus, null = für diese Strecke gibt es keines
- return `<header><button data-a="back">◀ Menü</button><b class="nm">${esc(r.name)}</b>${amUI()}<button data-a="cab">${cab?'Normal':'Führerstand'}</button><button data-a="night">🌙</button>${cab?'':INFO}
+ return `<header><button data-a="back">◀ Menü</button><b class="nm">${esc(r.name)}</b>${amUI()}<button data-a="cab">${cab?'Normal':'Führerstand'}</button>${NACHT()}${cab?'':INFO}
 <span class="tools">${edit?'<button data-a="edit" class="k-g">✔ Fertig</button><button data-a="edx" class="k-o" title="Alles seit «Bearbeiten» ungeschehen machen">✖ Abbrechen</button>':'<button data-a="edit">✎ Bearbeiten</button>'}${edit?'<button data-a="meta">Streckendaten</button>':''}<button data-a="names" class="${S.names?'on':''}">Bahnhofsnamen</button>${edit||!S.hpd?'':`<button data-a="prof" class="${S.prof?'on':''}" title="Höhenprofil mit Neigungen, Tunneln und Brücken">${HPI} Profil</button>`}${edit?'':'<button data-a="expr" title="Nur diese Strecke, ihre Betriebspunkte und deine Hervorhebungen">Export Strecke</button><button data-a="send" title="Diese Strecke mit deinen Einträgen an den Herausgeber schicken">Änderung einreichen</button>'}${edit?'<button data-a="farben">Hervorheben</button><button data-a="dup">Strecke duplizieren</button><button data-a="orig">Original</button><button data-a="del">Strecke löschen</button>':''}</span>${rt}</header>${zeigBar()}${hp===null?'<div class="hpk">Kein Höhenprofil: Diese Strecke fehlt im RADN.</div>':''}
 <div class="tbl${hp?hn?' nb':' hpt':''}">${hp&&!hn?hp+'</div>':`<table><thead><tr>${H.map((h,i)=>`<th style="width:${WD[i]}%">${F[i]=='abschnE'?SGH('E'):F[i]=='abschnA'?SGH('A'):h}</th>`).join('')}</tr></thead><tbody>${st.map((s,i)=>{const on=sl.includes(i),ce=edit&&!sl.length?' contenteditable="true"':'';
  if(s.sep!=null)return `<tr class="sep${on?' sl':''}${z&&neu(r.items[i])?' ae':''}" data-i="${i}"><td colspan="7"><div class="ce"${ce} data-f="sep">${esc(s.sep)}</div></td></tr>`;
@@ -470,7 +485,7 @@ function openOrMake(id,f){let r=S.routes.find(x=>x.id==id);
 const normImp=d=>{if((d.version||0)<12)d=feldV12(d);if(d.routes.some(r=>r.stations)){const st={};d={...d,version:12,routes:conv(d.routes,st,[]),bps:{...(d.bps||{}),...st}}}
  else if(d.version<9){const y=pathV7(d.routes,d.bps||{},S.base.bps,[]);typV8(y.bps);d={...d,version:12,routes:y.routes,bps:y.bps}}
  else if(d.version<11)d={...d,...haltV11(d.routes,d.bps)};   // v9/v10: Halteort pro Herkunft
- d.bps=plainB(d.bps||{});if(d.version<10)typV10(d.bps);d.version=12;return d};
+ d.bps=plainB(d.bps||{});if(d.version<10)typV10(d.bps);for(const r of d.routes)r.group||=grp0(r);d.version=12;return d};   // Einsendungen haben keine Gruppe
 const FN={einfahrt:'Einfahrt',abschnE:'Abschnitt einfahrseitig',halteort:'Halteort',abschnA:'Abschnitt ausfahrseitig',ausfahrt:'Ausfahrt',bemerkung:'Bemerkung',note:'Notiz',typ:'Typ'},nz=v=>{const t=txt(v).trim();return /^-+$/.test(t)?'':t};
 function inboxAdd(){const i=E('input');i.type='file';i.accept='.sbk,.json';i.multiple=true;i.onchange=async()=>{let n=0;
  for(const f of i.files){let d;try{d=JSON.parse(await f.text())}catch{}if(!d?.routes||(!d.routes.some(r=>r.stations)&&(d.version||2)<6))continue;d=normImp(d);
@@ -484,7 +499,7 @@ async function inboxOpen(i){const e=S.inbox[i],d=e.data,r=d.routes[0],L=S.routes
  const x=await modal(`${e.route} – von ${e.von||'ohne Namen'}${e.datum?', '+e.datum:''}\n${df.length} geänderte Felder${nk?', '+nk+' neue Einträge':''}${rc?'. Die Zeilenfolge der Strecke ist anders (Zeilen eingefügt, gelöscht oder verschoben) – dafür «Ganze Strecke übernehmen».':'.'}`,null,[['Markierte übernehmen','ok'],['Ganze Strecke übernehmen','all'],['Aus Eingang löschen','del'],['Zurück','x']],h);
  if(x.v=='ok'){const on=x.all.getAll('c').map(Number);for(const j of on){const y=df[j];S.bps[y.k][y.f]=clone(d.bps[y.k][y.f]);if(S.bps[y.k].cf){S.bps[y.k].cf=S.bps[y.k].cf.filter(c=>c!=y.f);if(!S.bps[y.k].cf.length)delete S.bps[y.k].cf}}
   if(on.length){e.done=1;await save();await put('inbox',S.inbox);render();await note(on.length+' Felder übernommen.')}}
- else if(x.v=='all'&&await yes('Strecke «'+e.route+'» ganz übernehmen? Zeilenfolge und alle Einträge der Einsendung ersetzen deine – auch in anderen Strecken, die dieselben Einträge nutzen.')){const k=S.routes.findIndex(y=>y.id==e.rid),n=clone(r);k<0?S.routes.push(n):S.routes[k]={...S.routes[k],items:n.items};Object.assign(S.bps,clone(d.bps));e.done=1;await save();await put('inbox',S.inbox);render();await note('Strecke übernommen.')}
+ else if(x.v=='all'&&await yes('Strecke «'+e.route+'» ganz übernehmen? Zeilenfolge und alle Einträge der Einsendung ersetzen deine – auch in anderen Strecken, die dieselben Einträge nutzen.')){const k=S.routes.findIndex(y=>y.id==e.rid),n={...clone(r),group:grp0(r)};k<0?S.routes.push(n):S.routes[k]={...S.routes[k],items:n.items};Object.assign(S.bps,clone(d.bps));e.done=1;await save();await put('inbox',S.inbox);render();await note('Strecke übernommen.')}
  else if(x.v=='del'&&await yes('Einsendung aus dem Eingang löschen?')){S.inbox.splice(i,1);await put('inbox',S.inbox);render()}
  else if(x.v=='x')return A.inbox();}
 // ---- Export / Import (.sbk, Version 2: Strecken + zentrale Betriebspunkte)
@@ -514,12 +529,14 @@ const dl=async(n,data,x='sbk')=>{const j=JSON.stringify(data,null,x=='sbk'?1:0),
  if(C?.isNativePlatform?.()){try{const P=C.Plugins,r=await P.Filesystem.writeFile({path:n+'.'+x,data:j,directory:'CACHE',encoding:'utf8'});await P.Share.share({title:n+'.'+x,url:r.uri})}catch(e){if(!/cancel/i.test(e.message))note('Export fehlgeschlagen: '+e.message);return false}return true}
  const a=E('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));a.download=n+'.'+x;a.click();return true};
 // ---- Änderung einreichen
-const einsendung=(rs,von)=>({...mitBasis(rs),art:'einsendung',von}),MAXE=290000;   // das Google-Skript nimmt höchstens 300 000 Zeichen
+const ohneG=r=>{if(!r)return r;const{group,...x}=r;return x};   // Gruppen sind persönliche Ordnung und reisen nicht mit
+const einsendung=(rs,von)=>{const e=mitBasis(rs),b=e.basis;return{...e,routes:e.routes.map(ohneG),basis:{...b,routes:Object.fromEntries(Object.entries(b.routes).map(([k,r])=>[k,ohneG(r)]))},art:'einsendung',von}},MAXE=290000;   // das Google-Skript nimmt höchstens 300 000 Zeichen
 function zumEinreichen(){   // Strecken mit eigenen Änderungen. Solche aus Karte oder Zugnummer nur, wenn ihre Einträge in keiner anderen dieser Strecken vorkommen
- const L=S.routes.filter(eigenS),k=r=>r.items.flatMap(keysOf).filter(x=>S.mine.bps?.[x]),da=new Set(L.filter(r=>!r.auto).flatMap(k));return L.filter(r=>!r.auto||k(r).some(x=>!da.has(x)))}
+ const L=S.routes.filter(r=>eigenS(r,1)),k=r=>r.items.flatMap(keysOf).filter(x=>S.mine.bps?.[x]),da=new Set(L.filter(r=>!r.auto).flatMap(k));return L.filter(r=>!r.auto||k(r).some(x=>!da.has(x)))}
 async function senden(rs,wahl){   // rs = Strecken; wahl: aus dem Menü, einzeln abwählbar
  let von='',hin='',aus=new Set();const ids={},wo=wahl?'«Änderungen verwalten → Daten lokal speichern»':'«Export Strecke»';
  if(!EINREICHEN)return note('Einreichen ist noch nicht eingerichtet. Lokal speichern geht mit '+wo+'.');
+ if(!wahl&&!eigenS(rs[0],1))return note('In dieser Strecke gibt es nichts einzureichen: Du hast nichts geändert.'+(S.mine.routes?.[rs[0].id]?'\nDeine Gruppen bleiben auf deinem Gerät, sie werden nicht eingereicht.':''));
  for(;;){const x=await modal((hin?hin+'\n\n':'')+(wahl?'Deine Änderungen in diesen Strecken beim Herausgeber einreichen.':'Strecke «'+rs[0].name+'» mit deinen Änderungen beim Herausgeber einreichen.')+'\nSie '+(wahl?'kommen':'kommt')+' in seinen Google-Drive-Ordner. Das braucht Netz.',null,[['Einreichen','ok'],['Abbrechen','x']],
    (wahl?`<div class="gl">${rs.map((r,i)=>`<label><input type="checkbox" name="r" value="${i}"${aus.has(i)?'':' checked'}> ${esc(r.name)}</label>`).join('')}</div>`:'')+`<label>Dein Name oder Kürzel (freiwillig, für Rückfragen)<input name="von" maxlength="40" value="${esc(von)}"></label>`);
   von=(x.f.von||'').trim();if(x.v!='ok')return;
@@ -554,7 +571,7 @@ const A={
  fav(){S.onlyFav=!S.onlyFav;render()},sort(){S.sort=S.sort=='az'?'buch':'az';render()},map(){S.map=true;render()},zi(){zoom(60)},zo(){zoom(-60)},
  mu(d){mswap(+d.x,+d.x-1)},md(d){mswap(+d.x,+d.x+1)},mx(d){S.msel.splice(+d.x,1);mapRe()},mrev(){S.mrev=!S.mrev;mapRe()},mclr(){S.msel=[];S.mrev=false;mapRe()},
  mshow(){const rows=radnRows(S.msel,null,S.mrev),k=mainKs(rows);if(!k.length)return note('Keine RADN-Betriebspunkte gefunden.');const a=k[0],b=k.at(-1);
-  openOrMake('Karte:'+S.msel.join('+')+':'+a+'>'+b,()=>({name:a+' → '+b+' ('+S.msel.join('+')+')',group:'Über Karte',nums:[...S.msel],auto:'karte',rows}))},
+  openOrMake('Karte:'+S.msel.join('+')+':'+a+'>'+b,()=>({name:a+' → '+b+' ('+S.msel.join('+')+')',group:AG[0],nums:[...S.msel],auto:'karte',rows}))},
  back(){stopAuto();cur=null;S.map=false;cab=false;render()},
  night(){S.night=!S.night;put('night',S.night);render()},names(){S.names=!S.names;put('names',S.names);render()},prof(){S.prof=!S.prof;render();if(!hpNeben())go(idx)},
  cab(){cab=!cab;if(cab){edit=false;S.sel=[]}render();go(idx);if(cab)navigator.wakeLock?.request('screen').catch(()=>{})},
@@ -566,7 +583,7 @@ const A={
  async addrow(){const x=await modal('Einfügen unter der gewählten Zeile (ohne Auswahl: am Ende)',null,[['Zeile','z'],['Trennlinie','t'],['Abbrechen','x']]);if(!x.v||x.v=='x')return;let o;if(x.v=='z'){const u='neu·'+uid();o={r:u,e:u+'·E',a:u+'·A'};for(const pt of'rea')S.bps[o[pt]]=PREC('',pt,'B')}else{const l=await ask('Beschriftung der Trennlinie','Gabelung');if(l===null)return;o={sep:l||'Gabelung'}}
   snap();const p=(S.sel.length?Math.max(...S.sel):cur.items.length-1)+1;cur.items.splice(p,0,o);if(o.sep!=null)relinkAll();S.sel=[];save();render();document.querySelector(`tr[data-i="${p}"] [data-f]`)?.focus()},
  async newr(){const id=((await ask('Neue Strecke – Kürzel (z. B. TH-FRI)'))||'').toUpperCase();if(!id)return;if(S.routes.some(r=>r.id==id))return note('Strecke existiert bereits.');edAn();S.routes.push(mk(id));save();cur=S.routes.at(-1);idx=0;edit=true;render()},
- async dup(){const id=((await ask('Kürzel der Kopie',cur.id+'-2'))||'').toUpperCase();if(!id)return;if(S.routes.some(r=>r.id==id))return note('Strecke existiert bereits.');const c=clone(cur);c.id=id;c.name=id.split('-').join(' → ');if(c.auto){delete c.auto;c.group='Eigene'}
+ async dup(){const id=((await ask('Kürzel der Kopie',cur.id+'-2'))||'').toUpperCase();if(!id)return;if(S.routes.some(r=>r.id==id))return note('Strecke existiert bereits.');const c=clone(cur);c.id=id;c.name=id.split('-').join(' → ');if(c.auto){delete c.auto;c.group=OG}
   S.routes.push(c);save();cur=c;idx=0;render()},
  async del(){if(await yes('«'+cur.name+'» löschen? Die Einträge der Betriebspunkte bleiben im zentralen Speicher.')){S.routes=S.routes.filter(r=>r!=cur);save();A.back()}},
  expr(){dl(cur.id,pack([cur]))},
@@ -577,9 +594,10 @@ const A={
   if(x.v?.[0]=='o')return inboxOpen(+x.v.slice(1))},
  async publ(){await dl('Herausgeber_'+new Date().toISOString().slice(0,16).replace(/[T:]/g,'-'),{...mitBasis(S.routes.filter(r=>!r.auto)),art:'herausgeber',del:diff().del,order:S.routes.filter(r=>!r.auto).map(r=>r.id)});   // ohne Strecken aus Karte und Zugnummer
   await note('Gespeichert im Ordner «Downloads». Jetzt im Projektordner starten:\npython tools/build_release.py\n\nDas Skript findet die Datei, zeigt Konflikte an und schlägt die Veröffentlichung vor.')},
- async bksave(){if(await dl('Streckenbuch',{version:12,app:VER,routes:S.routes,bps:S.bps,cc:ccOut()})){await bkDone();const b=$('#bk');if(b)b.innerHTML=''}},
+ async nvstart(){await put('bk',S.bk);location.reload()},   // der Browser speichert der Reihe nach: ist dieser Auftrag fertig, sind es auch alle davor
+ async bksave(){if(await dl('Streckenbuch',{version:12,app:VER,og:S.og?1:undefined,routes:S.routes,bps:S.bps,cc:ccOut()})){await bkDone();const b=$('#bk');if(b)b.innerHTML=''}},
  async verw(){const m=S.mine=diff(),R=Object.values(m.routes),n=(z,e,p)=>z?[z+' '+(z==1?e:p)]:[],cc=ccSig(S.cc)!=ccSig(S.std);   // Menü «Änderungen verwalten»
-  const was=[...n(new Set(Object.keys(m.bps).map(k=>k.split('·')[0])).size,'Betriebspunkt mit eigenen Einträgen','Betriebspunkte mit eigenen Einträgen'),...n(R.filter(d=>d.own&&!d.own.auto).length,'eigene Strecke','eigene Strecken'),...n(R.filter(d=>d.own?.auto).length,'Strecke aus Karte oder Zugnummer','Strecken aus Karte oder Zugnummer'),...n(R.filter(d=>!d.own).length,'geänderte Strecke','geänderte Strecken'),...n(m.del.length,'gelöschte Strecke (kommt zurück)','gelöschte Strecken (kommen zurück)'),...(cc?['eigene Hervorhebungen']:[])];
+  const was=[...n(new Set(Object.keys(m.bps).map(k=>k.split('·')[0])).size,'Betriebspunkt mit eigenen Einträgen','Betriebspunkte mit eigenen Einträgen'),...n(R.filter(d=>d.own&&!d.own.auto).length,'eigene Strecke','eigene Strecken'),...n(R.filter(d=>d.own?.auto).length,'Strecke aus Karte oder Zugnummer','Strecken aus Karte oder Zugnummer'),...n(R.filter(d=>!d.own&&!nurG(d)).length,'geänderte Strecke','geänderte Strecken'),...(m.og||R.some(d=>d.p&&'group'in d.p)?['eigene Gruppierungen']:[]),...n(m.del.length,'gelöschte Strecke (kommt zurück)','gelöschte Strecken (kommen zurück)'),...(cc?['eigene Hervorhebungen']:[])];
   const offen=bkOffen(),leer=!was.length,ein=zumEinreichen(),x=await modal('',null,[['Daten lokal speichern','sich','k-g'],['Änderungen einreichen','ein','k-b',!ein.length],['Änderungen in App anzeigen','zeig','k-w',leer],['Änderungen verwerfen','weg','k-r',leer],['Abbrechen','x','k-o']],`<div class="vwt">Änderungen verwalten</div><p>${leer?'Du hast keine eigenen Änderungen.':offen?'<b>Du hast Änderungen, die noch nicht lokal gespeichert sind.</b>':'Alle deine Änderungen sind lokal gespeichert.'}</p>`);
   if(x.v=='sich'){await A.bksave();return render()}
   if(x.v=='ein')return senden(ein,1);
@@ -589,8 +607,8 @@ const A={
   if(y.v!='weg')return;S.zeig=false;
   overlay({v:12});S.cc={...clone(S.std),nm:CC0.nm};await ccSave();S.mine=diff();await put('mine',S.mine);await bkDone();cur=null;render();return note('Erledigt. Das Streckenbuch entspricht jetzt dem Online-Stand.')},
  zeigaus(){S.zeig=false;render()},
- async orig(){const o=S.base,n=o.routes.find(r=>r.id==cur.id);if(!n)return note('Diese Strecke gibt es online nicht – kein Original vorhanden.');if(!await yes('Strecke und ihre Betriebspunkte auf das Original zurücksetzen? Eigene Änderungen an diesen Betriebspunkten gehen verloren – auch in anderen Strecken, die sie verwenden.'))return;snap();cur.items=clone(n.items);for(const p of RP)cur[p]=clone(n[p]);for(const it of n.items)for(const k of keysOf(it))if(o.bps[k])S.bps[k]=clone(o.bps[k]);save();render()},
- async meta(){const r=cur,gs=[...new Set(S.routes.map(x=>x.group))],ns=[...new Set([...S.hs.map(h=>h.n),...Object.keys(S.radn)])].sort(),sel=[...(r.nums||[])];
+ async orig(){const o=S.base,n=o.routes.find(r=>r.id==cur.id);if(!n)return note('Diese Strecke gibt es online nicht – kein Original vorhanden.');if(!await yes('Strecke und ihre Betriebspunkte auf das Original zurücksetzen? Eigene Änderungen an diesen Betriebspunkten gehen verloren – auch in anderen Strecken, die sie verwenden.'))return;snap();cur.items=clone(n.items);for(const p of RP)if(p!='group'||!S.og)cur[p]=clone(n[p]);for(const it of n.items)for(const k of keysOf(it))if(o.bps[k])S.bps[k]=clone(o.bps[k]);save();render()},
+ async meta(){const r=cur,gs=gruppen([...S.routes.map(x=>x.group),OG]),ns=[...new Set([...S.hs.map(h=>h.n),...Object.keys(S.radn)])].sort(),sel=[...(r.nums||[])];
   const ix=()=>SI||(SI=Object.fromEntries(ns.map(n=>{const e=S.info[n]||{},t=[n,e.an,e.bn,e.a,e.b];(S.radn[n]?.routes||[]).forEach(q=>{t.push(q.name);q.blocks.forEach(b=>b.pts.forEach(p=>t.push(p.k,p.n,S.didok[p.k])))});return[n,t.filter(Boolean).join(' ').toLowerCase()]})));
   const pr=modal('Streckendaten',null,[['Speichern','ok'],['Abbrechen','x']],`<label>Name<input name="name" value="${esc(r.name)}"></label><label>Allgemeine Himmelsrichtung der Strecke<select name="direction">${[['',''],['N','N – Nord'],['S','S – Süd'],['O','O – Ost'],['W','W – West']].map(([d,l])=>`<option value="${d}"${d==r.direction?' selected':''}>${l}</option>`).join('')}</select></label><label>Gruppe (Gliederung im Menü)<select name="group" onchange="this.nextElementSibling.style.display=this.value=='__new__'?'block':'none'">${gs.map(g=>`<option${g==r.group?' selected':''}>${esc(g)}</option>`).join('')}<option value="__new__">+ Neue Gruppe erfassen …</option></select><input name="newgroup" placeholder="Name der neuen Gruppe" style="display:none"></label><label>Streckennummern (RADN) – Reihenfolge = Fahrtrichtung</label><button type="button" id="nk">${CH} Auf der Karte wählen</button><input id="ns" data-noenter autocomplete="off" placeholder="Suchen: Nummer, Bahnhof oder Kürzel …"><div id="nr" class="gl"></div><div id="nsel" class="gl"></div><label><input type="checkbox" name="fill" value="1"${r.items.length?'':' checked'}> Betriebspunkte der gewählten Strecken in dieser Reihenfolge aus dem RADN einfügen (vorhandene Einträge mit gleichem Kürzel bleiben erhalten)</label>`);
   const dS=()=>{$('#nsel').innerHTML=sel.length?sel.map((n,i)=>`<div class="ns"><span><b>${i+1}.</b> ${esc(mlab(n))}</span><span><button type="button" data-u="${i}">▲</button><button type="button" data-d="${i}">▼</button><button type="button" data-x="${i}">✕</button></span></div>`).join(''):'<small>noch keine Strecke gewählt</small>'},
@@ -607,25 +625,62 @@ const A={
    dr(false);dm.appendChild(ov)};
   $('#nr').onclick=e=>{const b=e.target.closest('button');if(b){sel.push(b.dataset.p);dS();dR()}};
   $('#nsel').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.x!=null)sel.splice(+d.x,1);else if(d.u!=null&&+d.u>0)[sel[+d.u-1],sel[+d.u]]=[sel[+d.u],sel[+d.u-1]];else if(d.d!=null&&+d.d<sel.length-1)[sel[+d.d+1],sel[+d.d]]=[sel[+d.d],sel[+d.d+1]];dS();dR()};
-  const x=await pr;if(x.v!='ok')return;snap();r.name=x.f.name.trim()||r.name;r.direction=x.f.direction;r.group=(x.f.group=='__new__'?(x.f.newgroup||'').trim():x.f.group)||'Eigene';r.nums=sel;
+  const x=await pr;if(x.v!='ok')return;snap();r.name=x.f.name.trim()||r.name;r.direction=x.f.direction;r.group=(x.f.group=='__new__'?(x.f.newgroup||'').trim():x.f.group)||OG;r.nums=sel;
   if(x.f.fill){if(fillRadn(r))idx=0;else await note('Keine RADN-Betriebspunkte für diese Nummern gefunden.')}
   save();render()},
- async grp(){const gs=[...new Set(S.routes.map(r=>r.group))],x=await modal('Gruppe bilden: Namen eingeben (z. B. R-Modellbahn, IR 56 Basel) und Strecken ankreuzen. Bestehenden Namen wählen = Gruppe bearbeiten.',null,[['Speichern','ok'],['Abbrechen','x']],`<input name="g" list="gl2" placeholder="Gruppenname" oninput="document.querySelectorAll('.gl input').forEach(c=>c.checked=c.dataset.g==this.value)"><datalist id="gl2">${gs.map(g=>`<option>${esc(g)}</option>`).join('')}</datalist><div class="gl">${S.routes.map((r,i)=>`<label><input type="checkbox" name="r" value="${i}" data-g="${esc(r.group)}"> ${esc(r.name)} <small>${esc(r.direction||'')} ${esc(r.group)}</small></label>`).join('')}</div>`),g=(x.f.g||'').trim();if(x.v!='ok'||!g)return;const on=x.all.getAll('r');S.routes.forEach((r,i)=>{if(r.group==g&&!on.includes(String(i)))r.group='Ohne Gruppe'});on.forEach(i=>S.routes[+i].group=g);save();render()},
+ // Gruppieren: 1. Gruppe auswählen oder erstellen, 2. Strecken suchen und hinzufügen, 3. Liste der Strecken in dieser Gruppe. Dazu umbenennen und löschen.
+ // Jede Strecke gehört zu genau einer Gruppe, die Gruppe ist nur eine Angabe an der Strecke. G = geplante Gruppe jeder Strecke, auch über mehrere Gruppen hinweg; gilt erst mit «Speichern».
+ // her = Gruppe, aus der eine Strecke kommt (macht Umbenennen und Löschen mit), neu = erstellte Gruppen, um = umbenannt von → nach
+ async grp(){const G=new Map(S.routes.map(r=>[r.id,r.group])),alt=new Map(G),her=new Map(G),um=[];let g='',neu=[],was='',hin='';
+  const klein=x=>x.toLowerCase(),zahl=x=>[...G.values()].filter(v=>v==x).length,alle=()=>gruppen([...G.values(),...her.values(),...neu]).filter(x=>x!=OG),
+   zeile=r=>`${esc(r.name)} <small>${r.direction?'Richtung '+esc(r.direction):''}</small>`,
+   std=new Map(S.base.routes.map(r=>[r.id,r.group])),sg=r=>std.get(r.id)??grp0(r),
+   tausch=(a,b)=>{for(const m of[G,her])for(const[k,v]of m)if(v==a)m.set(k,b);neu=neu.flatMap(x=>x!=a?[x]:b==OG?[]:[b])};
+  for(;;){
+   const pr=modal('',null,[['Speichern','ok'],['Abbrechen','x']],`<b class="dt">Strecken gruppieren</b><select id="gw" data-noenter aria-label="Gruppe auswählen oder erstellen"></select>
+    <div id="gb" hidden><button type="button" id="gu">Umbenennen</button><button type="button" id="gx">Gruppe löschen</button></div>
+    <div id="gn" hidden><input id="gi" data-noenter placeholder="Name, z. B. R-Modellbahn" autocomplete="off" aria-label="Name der Gruppe"><button type="button" id="ge"></button></div><p id="gh" role="status"></p>
+    <div id="gs" hidden><label>Strecke hinzufügen<input id="gq" data-noenter type="search" placeholder="Strecke suchen …" autocomplete="off"></label><div id="gt" class="gl"></div><b class="gk" id="gk"></b><div id="gl"></div></div>
+    <div id="ga"><button value="alle"${S.og&&S.routes.every(r=>r.group==grp0(r))?' disabled':''}>Eigene Gruppierungen anlegen<small>alle Gruppen aufheben und neu beginnen</small></button><button value="std"${!S.og&&S.routes.every(r=>r.group==sg(r))?' disabled':''}>Standard-Gruppierungen wiederherstellen<small>wie vom Herausgeber vorgesehen</small></button></div>`);
+   const sp=dm.querySelector('button[value=ok]');
+   const wahl=()=>{$('#gw').innerHTML=`<option value="" disabled${g?'':' selected'}>Gruppe auswählen/erstellen</option>`+alle().map(x=>`<option value="g${esc(x)}"${x==g?' selected':''}>${esc(x)} (${zahl(x)})</option>`).join('')+'<option value="+">＋ Neue Gruppe erstellen …</option>'};
+   const treffer=()=>{const q=$('#gq').value.toLowerCase().split(/\s+/).filter(Boolean),L=S.routes.filter(r=>G.get(r.id)!=g&&q.every(t=>(r.name+' '+G.get(r.id)+' '+(r.nums||[]).join(' ')).toLowerCase().includes(t)));
+    $('#gt').innerHTML=L.map(r=>`<button type="button" data-p="${esc(r.id)}">+ ${zeile(r)}<small class="gj">${G.get(r.id)==OG?'ohne Gruppe':'jetzt in '+esc(G.get(r.id))}</small></button>`).join('')||'<small>keine Treffer</small>'};
+   const liste=()=>{const L=S.routes.filter(r=>G.get(r.id)==g);$('#gk').textContent=`Strecken in «${g}» (${L.length})`;$('#gl').innerHTML=L.map(r=>`<div class="ns"><span>${zeile(r)}</span><button type="button" data-x="${esc(r.id)}" aria-label="${esc(r.name)} entfernen">✕</button></div>`).join('')||'<small>Noch keine Strecke gewählt. Eine Gruppe ohne Strecken wird nicht gespeichert.</small>'};
+   const zeig=(t='')=>{was='';hin=t;wahl();$('#gh').textContent=hin;$('#gn').hidden=true;$('#gs').hidden=$('#gb').hidden=!g;$('#ga').hidden=!!g;if(AG.includes(g))$('#gb').hidden=true;if(g){treffer();liste()}sp.disabled=![...G].some(([k,v])=>alt.get(k)!=v)};
+   const name=w=>{was=w;sp.disabled=true;$('#gh').textContent='';$('#gs').hidden=$('#gb').hidden=$('#ga').hidden=true;$('#gn').hidden=false;$('#ge').textContent=w=='um'?'Umbenennen':'Erstellen';$('#gi').value=w=='um'?g:'';$('#gi').focus();$('#gi').select()};   // Namensfeld für eine neue (neu) oder die gewählte Gruppe (um)
+   const fertig=()=>{const n=$('#gi').value.trim(),da=alle().find(x=>klein(x)==klein(n)&&!(was=='um'&&x==g)),nein=t=>{$('#gh').textContent=t;$('#gi').focus()};if(!n)return $('#gi').focus();
+    if(was=='um'&&n==g)return zeig();if(da&&was=='um')return nein(`«${da}» gibt es schon. Wähle einen anderen Namen.`);if(!da&&[OG,...AG].some(x=>klein(x)==klein(n)))return nein('Diesen Namen braucht die App selbst. Wähle einen anderen.');
+    $('#gq').value='';if(was=='um'){const a=g;tausch(a,n);um.push([a,n]);g=n;return zeig(`«${a}» heisst neu «${n}». Gilt mit «Speichern».`)}if(!da)neu.push(n);g=da||n;zeig()};
+   const text=hin;zeig(text);
+   $('#gw').onchange=e=>{const v=e.target.value;$('#gq').value='';if(v=='+')name('neu');else{g=v.slice(1);zeig()}};
+   $('#gu').onclick=()=>name('um');$('#gx').onclick=()=>{const a=g,n=zahl(a);tausch(a,OG);g='';zeig(`Gruppe «${a}» gelöscht${n?`. ${n==1?'Ihre Strecke steht':'Ihre '+n+' Strecken stehen'} unter «${OG}»`:''}. Gilt mit «Speichern».`)};
+   $('#ge').onclick=fertig;$('#gi').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();fertig()}};$('#gq').oninput=treffer;$('#gq').onkeydown=e=>{if(e.key=='Enter')e.preventDefault()};
+   $('#gt').onclick=e=>{const b=e.target.closest('button');if(b){G.set(b.dataset.p,g);zeig()}};
+   $('#gl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.x;G.set(k,her.get(k)!=g?her.get(k):OG);zeig()};   // eben erst hinzugefügt: zurück in die bisherige Gruppe, sonst ohne Gruppe
+   const x=await pr;
+   if(x.v=='ok'){S.routes.forEach(r=>r.group=G.get(r.id));for(const[a,b]of um)S.zu=S.zu.map(z=>z==a?b:z);put('zu',S.zu);save();return render()}
+   if(x.v=='alle'){if((await modal('',null,[['Alle Gruppierungen löschen','weg','k-r'],['Abbrechen','x','k-o']],`<div class="warnr">Willst du wirklich alle Gruppierungen löschen?</div><p>Auch deine eigenen Gruppen werden aufgehoben. Strecken, Einträge und Favoriten bleiben. Die Standard-Gruppierungen kannst du jederzeit wiederherstellen.</p>${S.dev?'<p><b>Gilt nach dem Veröffentlichen für alle.</b></p>':''}`)).v!='weg')continue;
+    S.routes.forEach(r=>r.group=grp0(r));S.og=true;save();render();return A.grp()}   // gleich weiter: eigene Gruppen erstellen
+   if(x.v=='std'){if((await modal('Standard-Gruppierungen wiederherstellen?\nDeine eigenen Gruppen fallen weg. Eigene Strecken, die es online nicht gibt, stehen danach unter «'+OG+'». Strecken, Einträge und Favoriten bleiben.',null,[['Wiederherstellen','ok','k-g'],['Abbrechen','x','k-o']])).v!='ok')continue;
+    S.routes.forEach(r=>r.group=sg(r));S.og=false;save();return render()}
+   return}},
  async farben(){const C=S.cc,x=await modal('',null,[['Speichern','ok'],['Standard','d'],['Abbrechen','x']],'<b class="dt">Farbliches Hervorheben von Schlagwörtern</b><small>Gewünschtes Schlagwort in eine neue Zeile der jeweiligen Farb-Kategorie notieren</small>'+Object.keys(C.col).map(c=>`<div class="cl"><input type="color" name="col_${c}" value="${C.col[c]}"><b>${esc(CC0.nm[c])}</b></div><textarea name="kw_${c}" rows="3">${esc(C.kw[c].join('\n'))}</textarea>`).join(''));
   if(x.v=='d'){S.cc={...clone(S.std),nm:CC0.nm}}else if(x.v=='ok'){const vor=clone(C.kw);for(const c of Object.keys(C.col)){C.col[c]=x.f['col_'+c];C.kw[c]=String(x.f['kw_'+c]).split(/\r?\n/).map(w=>w.trim()).filter(Boolean)}kwEin(vor,C.kw)}else return;ccSave();render()},
  imp(){const i=E('input');i.type='file';i.accept='.sbk,.json';i.onchange=async()=>{let d;try{d=JSON.parse(await i.files[0].text())}catch{}if(!d?.routes)return note('Ungültige .sbk-Datei.');if(!d.routes.some(r=>r.stations)&&(d.version||2)<6)return note('Diese Datei stammt aus einer zu alten Version und kann nicht mehr gelesen werden.');
   d=normImp(d);
-  const x=await modal(`Import: ${d.routes.length} Strecke(n), ${Object.keys(d.bps||{}).length} Betriebspunkt-Einträge.\nZusammenführen: nur diese Strecken und Betriebspunkte werden ersetzt oder ergänzt, alle anderen eigenen Einträge bleiben.${d.cc?'\nGeänderte Hervorhebungen (Farben, Schlagwörter) aus der Datei gelten danach im ganzen Streckenbuch.':''}`,null,[['Zusammenführen','m'],['Überschreiben','o'],['Abbrechen','x']]);
-  if(x.v=='m'){d.routes.forEach(n=>{const k=S.routes.findIndex(r=>r.id==n.id);k<0?S.routes.push(n):S.routes[k]=n});Object.assign(S.bps,d.bps||{})}
-  else if(x.v=='o'&&await yes('Gesamtes Streckenbuch inklusive aller Betriebspunkte wirklich überschreiben?')){S.routes=d.routes;S.bps=d.bps||{}}else return;const h=ccIn(d.cc,x.v=='o');await save();if(x.v=='o')await bkDone();render();if(h)note('Import fertig. Die Hervorhebungen aus der Datei gelten jetzt im ganzen Streckenbuch.')};i.click()}
+  const x=await modal(`Import: ${d.routes.length} Strecke(n), ${Object.keys(d.bps||{}).length} Betriebspunkt-Einträge.\nZusammenführen: nur diese Strecken und Betriebspunkte werden ersetzt oder ergänzt, alle anderen eigenen Einträge bleiben. Deine Gruppen bleiben auch, neue Strecken kommen ohne Gruppe dazu.${d.cc?'\nGeänderte Hervorhebungen (Farben, Schlagwörter) aus der Datei gelten danach im ganzen Streckenbuch.':''}`,null,[['Zusammenführen','m'],['Überschreiben','o'],['Abbrechen','x']]);
+  if(x.v=='m'){d.routes.forEach(n=>{const k=S.routes.findIndex(r=>r.id==n.id);n.group=k<0?grp0(n):S.routes[k].group;k<0?S.routes.push(n):S.routes[k]=n});Object.assign(S.bps,d.bps||{})}
+  else if(x.v=='o'&&await yes('Gesamtes Streckenbuch inklusive aller Betriebspunkte wirklich überschreiben?')){S.routes=d.routes;S.bps=d.bps||{};S.og=!!d.og}else return;const h=ccIn(d.cc,x.v=='o');await save();if(x.v=='o')await bkDone();render();if(h)note('Import fertig. Die Hervorhebungen aus der Datei gelten jetzt im ganzen Streckenbuch.')};i.click()}
 };
 function click(e){const t=e.target.closest('button,tr,a');if(!t)return;const d=t.dataset;
  if(d.o){cur=S.routes.find(r=>r.id==d.o);idx=0;edit=false;S.map=false;
   if(d.zl){const c=lnProf(d.zl,profs());if(c){S.ztyp[d.o]=c;put('ztyp',S.ztyp)}}render()}
  else if(d.f){const k=S.favs.indexOf(d.f);k<0?S.favs.push(d.f):S.favs.splice(k,1);put('favs',S.favs);render()}
+ else if(d.g){S.zu=S.zu.includes(d.g)?S.zu.filter(g=>g!=d.g):[...S.zu,d.g];put('zu',S.zu);$('#ls').innerHTML=list();document.querySelector(`[data-g="${CSS.escape(d.g)}"]`)?.focus({preventScroll:true})}   // Gruppe auf- oder zuklappen: nur auf diesem Gerät gemerkt, keine eigene Änderung
  else if(d.h){const i=S.msel.indexOf(d.h);i<0?S.msel.push(d.h):S.msel.splice(i,1);mapRe()}
  else if(d.zn){S.zq=d.zn;render()}
- else if(d.zr){const z=zpat(d.zr);openOrMake(zid(d.zr,z),()=>({name:z.ln+' '+z.P[0]+' → '+z.P.at(-1),group:'Über Zugnummer',auto:'zug',rows:trainRows(z.P),halte:z.P}));if(cur&&cur.zn!=d.zr){cur.zn=d.zr;save(1);render()}}   // zuletzt gewählte Zugnummer: ihre Fahrzeiten
+ else if(d.zr){const z=zpat(d.zr);openOrMake(zid(d.zr,z),()=>({name:z.ln+' '+z.P[0]+' → '+z.P.at(-1),group:AG[1],auto:'zug',rows:trainRows(z.P),halte:z.P}));if(cur&&cur.zn!=d.zr){cur.zn=d.zr;save(1);render()}}   // zuletzt gewählte Zugnummer: ihre Fahrzeiten
  else if(d.l){const k=view(cur)[+t.closest('tr').dataset.i].betriebspunkt,r=findRoute(d.l,k),op=r=>{const a=d.l.split('-')[0],v=view(r);cur=r;idx=v.findIndex(s=>s.betriebspunkt==k);if(idx<0)idx=Math.max(0,v.findIndex(s=>s.betriebspunkt==a));render();go(idx)};
   if(r)op(r);else yes('Die Strecke '+d.l+' gibt es noch nicht. Leer anlegen?').then(ok=>{if(ok){const n=mk(d.l);S.routes.push(n);save();op(n)}})}
  else if(d.a)A[d.a]?.(d);
